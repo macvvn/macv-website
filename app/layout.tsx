@@ -18,12 +18,12 @@ const dmSans = DM_Sans({
 })
 
 export const metadata: Metadata = {
-  title: "MACV | Premium Merchandise",
-  description: "Custom merchandise for brands — softgoods, hardgoods, and more. Serving US & EU markets.",
+  title: "MACV | Custom Merchandise OEM & ODM",
+  description: "MACV specializes in OEM & ODM trading of soft goods, paper-based packaging, and hard goods. Serving US & EU markets.",
   icons: {
-    icon: "/favicon.png",
-    shortcut: "/favicon.png",
-    apple: "/favicon.png",
+    icon: "/macv-logo-removebg-preview.png",
+    shortcut: "/macv-logo-removebg-preview.png",
+    apple: "/macv-logo-removebg-preview.png",
   },
 }
 

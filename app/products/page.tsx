@@ -213,6 +213,43 @@ function SocksSketch() {
   )
 }
 
+function HoodieSketch() {
+  return (
+    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="1.2" className="w-full h-full opacity-60">
+      {/* Body */}
+      <path d="M20 22 L10 35 L25 40 L25 80 L75 80 L75 40 L90 35 L80 22 Q65 16 60 26 Q50 34 40 26 Q35 16 20 22Z" />
+      {/* Hood */}
+      <path d="M40 26 Q38 18 50 14 Q62 18 60 26" strokeWidth="1.1" />
+      {/* Front zipper */}
+      <line x1="50" y1="26" x2="50" y2="80" strokeWidth="0.9" />
+      {/* Pocket */}
+      <path d="M32 58 L32 72 L68 72 L68 58" strokeWidth="0.8" />
+      {/* Cuffs */}
+      <line x1="25" y1="74" x2="75" y2="74" strokeWidth="0.7" strokeDasharray="3 2" />
+      {/* Hood stitching */}
+      <path d="M42 26 Q50 20 58 26" strokeWidth="0.6" strokeDasharray="2 2" />
+    </svg>
+  )
+}
+
+function PoloSketch() {
+  return (
+    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="1.2" className="w-full h-full opacity-60">
+      {/* Body */}
+      <path d="M20 20 L10 35 L25 40 L25 80 L75 80 L75 40 L90 35 L80 20 Q68 16 65 22 L58 27 Q50 32 42 27 L35 22 Q32 16 20 20Z" />
+      {/* Collar */}
+      <path d="M42 27 L40 20 L50 25 L60 20 L58 27" strokeWidth="1" />
+      <path d="M43 27 L42 33 L50 30 L58 33 L57 27" strokeWidth="0.8" />
+      {/* Placket + buttons */}
+      <line x1="50" y1="30" x2="50" y2="52" strokeWidth="0.8" />
+      <circle cx="50" cy="36" r="1.5" strokeWidth="0.7" />
+      <circle cx="50" cy="43" r="1.5" strokeWidth="0.7" />
+      {/* Hem */}
+      <line x1="25" y1="73" x2="75" y2="73" strokeWidth="0.6" strokeDasharray="3 2" />
+    </svg>
+  )
+}
+
 function DefaultSketch() {
   return (
     <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="1.2" className="w-full h-full opacity-60">
@@ -227,7 +264,9 @@ function DefaultSketch() {
   )
 }
 
-function ProductSketch({ subcategory }: { subcategory: string }) {
+function ProductSketch({ subcategory, slug }: { subcategory: string; slug: string }) {
+  if (slug === "polo") return <PoloSketch />
+  if (slug === "hoodie") return <HoodieSketch />
   const sub = subcategory.toLowerCase()
   if (sub === "apparel") return <ApparelSketch />
   if (sub === "bag") return <BagSketch />
@@ -259,7 +298,7 @@ function ProductCard({ product }: { product: Product }) {
     >
       <div className="aspect-square border-b border-border bg-muted/30 p-6 flex items-center justify-center">
         <div className="w-full h-full max-w-[140px] max-h-[140px] text-foreground/50 group-hover:text-foreground/70 transition-colors">
-          <ProductSketch subcategory={product.subcategory} />
+          <ProductSketch subcategory={product.subcategory} slug={product.slug} />
         </div>
       </div>
       <div className="flex flex-col gap-2 p-5">
@@ -270,7 +309,7 @@ function ProductCard({ product }: { product: Product }) {
           {product.name}
         </h3>
         <p className="text-xs text-muted-foreground font-sans">
-          MOQ: {product.minOrderQty} units
+          Low MOQ
         </p>
         <span className="mt-2 inline-flex items-center gap-1 text-sm text-primary font-sans group-hover:gap-2 transition-all">
           View Details
@@ -306,8 +345,6 @@ export default async function ProductsPage({
   // Sidebar subcategories
   const showSoftSubs = !cat || cat === "softgoods"
   const showHardSubs = !cat || cat === "hardgoods"
-
-  const filterCat = cat === "softgoods" ? "softgoods" : cat === "hardgoods" ? "hardgoods" : ""
 
   return (
     <div className="min-h-screen bg-background">

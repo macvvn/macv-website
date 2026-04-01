@@ -289,6 +289,56 @@ function RainCoatSketchLarge() {
   )
 }
 
+function HoodieSketchLarge() {
+  return (
+    <svg viewBox="0 0 300 300" fill="none" stroke="currentColor" strokeWidth="1.5" className="w-full h-full opacity-70">
+      {/* Body */}
+      <path d="M60 66 L30 105 L75 120 L75 240 L225 240 L225 120 L270 105 L240 66 Q195 48 180 78 Q150 102 120 78 Q105 48 60 66Z" />
+      {/* Sleeves */}
+      <path d="M60 66 L30 105 L75 120 L75 96 Z" />
+      <path d="M240 66 L270 105 L225 120 L225 96 Z" />
+      {/* Hood */}
+      <path d="M120 78 Q114 54 150 42 Q186 54 180 78" strokeWidth="1.3" />
+      <path d="M126 78 Q122 62 150 52 Q178 62 174 78" strokeWidth="0.8" strokeDasharray="4 3" />
+      {/* Front zipper */}
+      <line x1="150" y1="78" x2="150" y2="240" strokeWidth="1.1" />
+      {/* Kangaroo pocket */}
+      <path d="M96 174 L96 210 L204 210 L204 174" strokeWidth="1" />
+      <line x1="150" y1="174" x2="150" y2="210" strokeWidth="0.7" />
+      {/* Hem rib */}
+      <line x1="75" y1="225" x2="225" y2="225" strokeWidth="0.9" strokeDasharray="5 3" />
+      {/* Cuff lines */}
+      <line x1="30" y1="100" x2="30" y2="108" strokeWidth="1" />
+      <line x1="270" y1="100" x2="270" y2="108" strokeWidth="1" />
+    </svg>
+  )
+}
+
+function PoloSketchLarge() {
+  return (
+    <svg viewBox="0 0 300 300" fill="none" stroke="currentColor" strokeWidth="1.5" className="w-full h-full opacity-70">
+      {/* Body */}
+      <path d="M60 60 L30 105 L75 120 L75 240 L225 240 L225 120 L270 105 L240 60 Q210 50 195 65 L175 80 Q165 90 150 90 Q135 90 125 80 L105 65 Q90 50 60 60Z" />
+      {/* Sleeves */}
+      <path d="M60 60 L30 105 L75 120 L75 92 Z" />
+      <path d="M240 60 L270 105 L225 120 L225 92 Z" />
+      {/* Collar — polo collar detail */}
+      <path d="M125 80 L120 60 L150 75 L180 60 L175 80" strokeWidth="1.2" />
+      <path d="M130 80 L126 95 L150 88 L174 95 L170 80" strokeWidth="1" />
+      {/* Placket buttons */}
+      <line x1="150" y1="88" x2="150" y2="155" strokeWidth="1" />
+      <circle cx="150" cy="105" r="3.5" strokeWidth="0.9" />
+      <circle cx="150" cy="122" r="3.5" strokeWidth="0.9" />
+      <circle cx="150" cy="139" r="3.5" strokeWidth="0.9" />
+      {/* Side seams */}
+      <line x1="75" y1="120" x2="75" y2="240" strokeWidth="0.5" strokeDasharray="4 3" />
+      <line x1="225" y1="120" x2="225" y2="240" strokeWidth="0.5" strokeDasharray="4 3" />
+      {/* Hem line */}
+      <line x1="75" y1="225" x2="225" y2="225" strokeWidth="0.8" strokeDasharray="5 3" />
+    </svg>
+  )
+}
+
 function DefaultSketchLarge() {
   return (
     <svg viewBox="0 0 300 300" fill="none" stroke="currentColor" strokeWidth="1.5" className="w-full h-full opacity-70">
@@ -303,7 +353,9 @@ function DefaultSketchLarge() {
   )
 }
 
-function ProductSketchLarge({ subcategory }: { subcategory: string }) {
+function ProductSketchLarge({ subcategory, slug }: { subcategory: string; slug: string }) {
+  if (slug === "polo") return <PoloSketchLarge />
+  if (slug === "hoodie") return <HoodieSketchLarge />
   const sub = subcategory.toLowerCase()
   if (sub === "apparel") return <ApparelSketchLarge />
   if (sub === "bag") return <BagSketchLarge />
@@ -335,7 +387,7 @@ function RelatedCard({ product }: { product: Product }) {
     >
       <div className="aspect-square bg-muted/30 border-b border-border p-5 flex items-center justify-center">
         <div className="w-full h-full max-w-[100px] max-h-[100px] text-foreground/45 group-hover:text-foreground/65 transition-colors">
-          <ProductSketchLarge subcategory={product.subcategory} />
+          <ProductSketchLarge subcategory={product.subcategory} slug={product.slug} />
         </div>
       </div>
       <div className="p-4 flex flex-col gap-1.5">
@@ -345,7 +397,7 @@ function RelatedCard({ product }: { product: Product }) {
         <h4 className="font-heading text-lg font-light text-foreground leading-snug">
           {product.name}
         </h4>
-        <p className="text-xs text-muted-foreground font-sans">MOQ: {product.minOrderQty}</p>
+        <p className="text-xs text-muted-foreground font-sans">Low MOQ</p>
         <span className="mt-1 text-sm text-primary font-sans group-hover:underline underline-offset-4">
           View Details →
         </span>
@@ -418,7 +470,7 @@ export default async function ProductDetailPage({
             {/* Sketch area */}
             <div className="aspect-square border border-border bg-muted/30 p-10 flex items-center justify-center">
               <div className="w-full h-full text-foreground/55">
-                <ProductSketchLarge subcategory={product.subcategory} />
+                <ProductSketchLarge subcategory={product.subcategory} slug={product.slug} />
               </div>
             </div>
 
@@ -489,7 +541,7 @@ export default async function ProductDetailPage({
                       Minimum Order Qty
                     </td>
                     <td className="px-4 py-3 text-foreground">
-                      {product.minOrderQty} units
+                      Low MOQ — contact us for details
                     </td>
                   </tr>
                   <tr className="border-b border-border">

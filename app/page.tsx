@@ -15,7 +15,7 @@ export default function HomePage() {
   const featured = [...softgoods.slice(0, 4), ...hardgoods.slice(0, 2)]
 
   const tickerText =
-    "SOFTGOODS · HARDGOODS · CUSTOM BRANDING · US & EU MARKETS · MOQ 50+ · 30-45 DAY LEAD TIME · "
+    "SOFTGOODS · HARDGOODS · CUSTOM BRANDING · US & EU MARKETS · LOW MOQ · 30-45 DAY LEAD TIME · "
 
   return (
     <>
@@ -41,7 +41,7 @@ export default function HomePage() {
           {/* Left — Copy */}
           <div className="flex flex-col gap-8 max-w-xl">
             <span className="font-sans text-xs tracking-widest uppercase font-medium text-[#C4622D]">
-              Premium Custom Merchandise
+              Custom Merchandise OEM &amp; ODM
             </span>
 
             <h1 className="font-heading text-6xl lg:text-8xl font-light leading-tight text-foreground">
@@ -291,8 +291,8 @@ export default function HomePage() {
             },
             {
               num: "02",
-              title: "MOQ from 50 Units",
-              body: "Low minimum order quantities make custom branding accessible to emerging and established brands alike, without sacrificing unit quality.",
+              title: "Low MOQ",
+              body: "We offer flexible minimum order quantities tailored to your product type, making custom branding accessible to both emerging and established brands.",
             },
             {
               num: "03",
@@ -389,7 +389,7 @@ export default function HomePage() {
                 </div>
 
                 <p className="font-sans text-xs text-muted-foreground">
-                  MOQ {product.minOrderQty} &nbsp;&middot;&nbsp; {product.leadTime}
+                  Low MOQ &nbsp;&middot;&nbsp; {product.leadTime}
                 </p>
 
                 <div className="mt-auto pt-2">
@@ -441,7 +441,7 @@ export default function HomePage() {
 
           {/* Trust strip */}
           <div className="flex flex-wrap gap-6 justify-center pt-4 font-sans text-xs tracking-widest uppercase text-white/30">
-            <span>MOQ 50+</span>
+            <span>Low MOQ</span>
             <span>&middot;</span>
             <span>30–45 Day Lead Time</span>
             <span>&middot;</span>

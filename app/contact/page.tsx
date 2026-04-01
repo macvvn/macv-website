@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <main className="bg-background text-foreground">
-      <section className="px-6 pt-24 pb-24 md:px-16 lg:px-24">
+      <section className="px-6 pt-28 pb-24 md:px-16 lg:px-24">
         <div className="mx-auto max-w-6xl">
           <div className="grid grid-cols-1 gap-16 lg:grid-cols-2 lg:gap-24">
             {/* ── Left Column: Contact Info ──────────────────────────── */}
@@ -37,122 +37,64 @@ export default function ContactPage() {
                 </h2>
 
                 <div className="flex flex-col gap-4">
-                  {/* Email */}
+                  {/* Company Name */}
                   <div className="flex items-start gap-4">
                     <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center border border-primary/30">
-                      <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="1.5"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        className="text-primary"
-                        aria-hidden="true"
-                      >
-                        <rect x="2" y="4" width="20" height="16" rx="0" />
-                        <path d="m2 4 10 9 10-9" />
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-primary" aria-hidden="true">
+                        <rect x="2" y="7" width="20" height="15" rx="0" /><path d="M16 7V5a2 2 0 0 0-4 0v2M8 7V5a2 2 0 0 0-4 0v2" />
                       </svg>
                     </div>
                     <div>
-                      <p className="text-xs uppercase tracking-wider text-muted-foreground">
-                        Email
+                      <p className="text-xs uppercase tracking-wider text-muted-foreground">Company</p>
+                      <p className="text-sm font-medium text-foreground">
+                        MACV Trading Service Import Export Company Limited
                       </p>
-                      <a
-                        href="mailto:info@macv.com"
-                        className="text-sm font-medium text-foreground underline underline-offset-4 hover:text-primary transition-colors"
-                      >
-                        info@macv.com
+                    </div>
+                  </div>
+
+                  {/* Address */}
+                  <div className="flex items-start gap-4">
+                    <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center border border-primary/30">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-primary" aria-hidden="true">
+                        <path d="M20 10c0 4.418-8 12-8 12S4 14.418 4 10a8 8 0 1 1 16 0z" /><circle cx="12" cy="10" r="2.5" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p className="text-xs uppercase tracking-wider text-muted-foreground">Address</p>
+                      <p className="text-sm font-medium text-foreground">
+                        3 Bees Tower, 281 Nguyen Van Troi Street,<br />
+                        Phu Nhuan Ward, Ho Chi Minh City, Vietnam
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Email */}
+                  <div className="flex items-start gap-4">
+                    <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center border border-primary/30">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-primary" aria-hidden="true">
+                        <rect x="2" y="4" width="20" height="16" rx="0" /><path d="m2 4 10 9 10-9" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p className="text-xs uppercase tracking-wider text-muted-foreground">Email</p>
+                      <a href="mailto:sales.macv@gmail.com" className="text-sm font-medium text-foreground underline underline-offset-4 hover:text-primary transition-colors">
+                        sales.macv@gmail.com
                       </a>
                     </div>
                   </div>
 
-                  {/* US Office */}
+                  {/* Phone */}
                   <div className="flex items-start gap-4">
                     <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center border border-primary/30">
-                      <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="1.5"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        className="text-primary"
-                        aria-hidden="true"
-                      >
-                        <path d="M20 10c0 4.418-8 12-8 12S4 14.418 4 10a8 8 0 1 1 16 0z" />
-                        <circle cx="12" cy="10" r="2.5" />
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-primary" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z" />
                       </svg>
                     </div>
                     <div>
-                      <p className="text-xs uppercase tracking-wider text-muted-foreground">
-                        US Office
-                      </p>
-                      <p className="text-sm font-medium text-foreground">
-                        New York, NY, United States
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* EU Office */}
-                  <div className="flex items-start gap-4">
-                    <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center border border-primary/30">
-                      <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="1.5"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        className="text-primary"
-                        aria-hidden="true"
-                      >
-                        <path d="M20 10c0 4.418-8 12-8 12S4 14.418 4 10a8 8 0 1 1 16 0z" />
-                        <circle cx="12" cy="10" r="2.5" />
-                      </svg>
-                    </div>
-                    <div>
-                      <p className="text-xs uppercase tracking-wider text-muted-foreground">
-                        EU Office
-                      </p>
-                      <p className="text-sm font-medium text-foreground">
-                        Amsterdam, Netherlands
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* Working Hours */}
-                  <div className="flex items-start gap-4">
-                    <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center border border-primary/30">
-                      <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="1.5"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        className="text-primary"
-                        aria-hidden="true"
-                      >
-                        <circle cx="12" cy="12" r="9" />
-                        <path d="M12 7v5l3 2" />
-                      </svg>
-                    </div>
-                    <div>
-                      <p className="text-xs uppercase tracking-wider text-muted-foreground">
-                        Working Hours
-                      </p>
-                      <p className="text-sm font-medium text-foreground">
-                        Mon–Fri, 9am–6pm EST / CET
-                      </p>
+                      <p className="text-xs uppercase tracking-wider text-muted-foreground">Phone</p>
+                      <a href="tel:+84857020202" className="text-sm font-medium text-foreground underline underline-offset-4 hover:text-primary transition-colors">
+                        +84 857 020 202
+                      </a>
                     </div>
                   </div>
                 </div>

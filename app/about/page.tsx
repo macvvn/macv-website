@@ -10,7 +10,7 @@ export default function AboutPage() {
   return (
     <main className="bg-background text-foreground">
       {/* ── Hero ─────────────────────────────────────────────────────── */}
-      <section className="px-6 pt-24 pb-16 md:px-16 lg:px-24">
+      <section className="px-6 pt-28 pb-16 md:px-16 lg:px-24">
         <div className="mx-auto max-w-5xl">
           <h1 className="font-heading text-6xl font-light leading-tight tracking-tight text-foreground">
             About MACV
@@ -125,7 +125,7 @@ export default function AboutPage() {
           <div className="flex flex-wrap items-center justify-between gap-y-6">
             <div className="flex flex-col items-center gap-1 text-center">
               <span className="font-heading text-4xl font-light text-primary-foreground">
-                500+
+                100+
               </span>
               <span className="text-xs uppercase tracking-widest text-primary-foreground/70">
                 Brands Served

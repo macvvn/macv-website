@@ -65,10 +65,10 @@ export default function QuoteForm({ productName }: QuoteFormProps) {
         <p className="text-sm text-muted-foreground">
           You may send artwork or logos to{" "}
           <a
-            href="mailto:info@macv.com"
+            href="mailto:sales.macv@gmail.com"
             className="text-primary underline underline-offset-4"
           >
-            info@macv.com
+            sales.macv@gmail.com
           </a>{" "}
           at any time.
         </p>
@@ -242,10 +242,10 @@ export default function QuoteForm({ productName }: QuoteFormProps) {
       <p className="text-xs text-muted-foreground">
         You may send artwork / logos to{" "}
         <a
-          href="mailto:info@macv.com"
+          href="mailto:sales.macv@gmail.com"
           className="text-primary underline underline-offset-4"
         >
-          info@macv.com
+          sales.macv@gmail.com
         </a>{" "}
         after submission.
       </p>

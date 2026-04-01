@@ -32,7 +32,7 @@ const articles = [
     category: "Trends",
     title: "5 Trending Merchandise Items for 2025",
     excerpt:
-      "From premium drinkware to biodegradable packaging inserts, these are the product categories generating the most demand from brands in our portfolio this year.",
+      "From custom drinkware to biodegradable packaging inserts, these are the product categories generating the most demand from brands in our portfolio this year.",
     slug: "trending-merchandise-2025",
   },
   {
@@ -78,7 +78,7 @@ export default function NewsPage() {
   return (
     <main className="bg-background text-foreground">
       {/* ── Page Header ───────────────────────────────────────────────── */}
-      <section className="px-6 pt-24 pb-16 md:px-16 lg:px-24">
+      <section className="px-6 pt-28 pb-16 md:px-16 lg:px-24">
         <div className="mx-auto max-w-5xl">
           <h1 className="font-heading text-6xl font-light leading-tight tracking-tight">
             News &amp; Updates
