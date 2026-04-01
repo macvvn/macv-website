@@ -1,0 +1,134 @@
+import Link from "next/link"
+
+const companyLinks = [
+  { href: "/about", label: "About Us" },
+  { href: "/news", label: "News" },
+  { href: "/contact", label: "Contact" },
+]
+
+const productLinks = [
+  { href: "/products/softgoods", label: "Softgoods" },
+  { href: "/products/hardgoods", label: "Hardgoods" },
+  { href: "/products", label: "View All" },
+]
+
+export default function Footer() {
+  return (
+    <footer className="border-t border-border bg-background">
+      <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8">
+
+          {/* Brand column */}
+          <div className="lg:col-span-1 flex flex-col gap-4">
+            <Link
+              href="/"
+              className="font-heading text-2xl font-semibold tracking-widest text-foreground hover:text-primary transition-colors"
+            >
+              MACV
+            </Link>
+            <p className="text-sm text-muted-foreground leading-relaxed max-w-[220px]">
+              Custom merchandise for brands that care about quality. Softgoods, hardgoods, and beyond.
+            </p>
+            <p className="text-xs text-muted-foreground tracking-wider uppercase mt-2">
+              Serving US &amp; EU Markets
+            </p>
+          </div>
+
+          {/* Company column */}
+          <div className="flex flex-col gap-4">
+            <h3 className="text-xs font-medium tracking-widest uppercase text-foreground">
+              Company
+            </h3>
+            <ul className="flex flex-col gap-3">
+              {companyLinks.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Products column */}
+          <div className="flex flex-col gap-4">
+            <h3 className="text-xs font-medium tracking-widest uppercase text-foreground">
+              Products
+            </h3>
+            <ul className="flex flex-col gap-3">
+              {productLinks.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Contact column */}
+          <div className="flex flex-col gap-4">
+            <h3 className="text-xs font-medium tracking-widest uppercase text-foreground">
+              Get in Touch
+            </h3>
+            <ul className="flex flex-col gap-3">
+              <li>
+                <a
+                  href="mailto:hello@macv.com"
+                  className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                >
+                  hello@macv.com
+                </a>
+              </li>
+              <li className="pt-2">
+                <span className="text-xs tracking-wider uppercase text-muted-foreground font-medium">
+                  United States
+                </span>
+                <p className="text-sm text-muted-foreground mt-1 leading-relaxed">
+                  New York, NY
+                </p>
+              </li>
+              <li className="pt-1">
+                <span className="text-xs tracking-wider uppercase text-muted-foreground font-medium">
+                  Europe
+                </span>
+                <p className="text-sm text-muted-foreground mt-1 leading-relaxed">
+                  Amsterdam, NL
+                </p>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        {/* Bottom bar */}
+        <div className="mt-16 pt-8 border-t border-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p className="text-xs text-muted-foreground">
+            &copy; {new Date().getFullYear()} MACV. All rights reserved.
+          </p>
+          <div className="flex items-center gap-6">
+            <Link
+              href="/privacy"
+              className="text-xs text-muted-foreground hover:text-primary transition-colors"
+            >
+              Privacy Policy
+            </Link>
+            <Link
+              href="/terms"
+              className="text-xs text-muted-foreground hover:text-primary transition-colors"
+            >
+              Terms of Use
+            </Link>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+  )
+}
