@@ -1,4 +1,5 @@
 import Link from "next/link"
+import Image from "next/image"
 import {
   products,
   softgoodsSubcategories,
@@ -296,10 +297,39 @@ function ProductCard({ product }: { product: Product }) {
       href={`/products/${product.category}/${product.slug}`}
       className="group flex flex-col border border-border bg-card hover:border-foreground/30 transition-colors duration-200"
     >
-      <div className="aspect-square border-b border-border bg-muted/30 p-6 flex items-center justify-center">
-        <div className="w-full h-full max-w-[140px] max-h-[140px] text-foreground/50 group-hover:text-foreground/70 transition-colors">
-          <ProductSketch subcategory={product.subcategory} slug={product.slug} />
-        </div>
+      <div className="relative aspect-square border-b border-border bg-muted/30 overflow-hidden">
+        {product.image ? (
+          <>
+            {/* Primary image */}
+            <Image
+              src={product.image}
+              alt={product.name}
+              width={400}
+              height={400}
+              className={`w-full h-full object-cover transition-opacity duration-500 ease-in-out ${
+                product.images && product.images.length > 1
+                  ? "opacity-100 group-hover:opacity-0"
+                  : ""
+              }`}
+            />
+            {/* Secondary image on hover */}
+            {product.images && product.images[1] && (
+              <Image
+                src={product.images[1]}
+                alt={`${product.name} alternate`}
+                width={400}
+                height={400}
+                className="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out"
+              />
+            )}
+          </>
+        ) : (
+          <div className="w-full h-full flex items-center justify-center p-6">
+            <div className="w-full h-full max-w-[140px] max-h-[140px] text-foreground/50 group-hover:text-foreground/70 transition-colors">
+              <ProductSketch subcategory={product.subcategory} slug={product.slug} />
+            </div>
+          </div>
+        )}
       </div>
       <div className="flex flex-col gap-2 p-5">
         <span className="text-xs uppercase tracking-wider text-muted-foreground font-sans">

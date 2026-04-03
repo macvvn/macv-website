@@ -128,7 +128,7 @@ export default function Nav() {
                 </button>
               </SheetTrigger>
               <SheetContent side="right" className="w-[280px] bg-background border-l border-border">
-                <div className="flex flex-col gap-8 pt-12">
+                <div className="flex flex-col gap-8 pt-12 px-6">
                   <Link href="/" className="flex items-center" onClick={() => setOpen(false)}>
                     <Image
                       src="/macv-logo-removebg.png"

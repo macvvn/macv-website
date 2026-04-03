@@ -143,7 +143,7 @@ export default function AboutPage() {
             <div className="hidden h-10 w-px bg-primary-foreground/20 md:block" />
             <div className="flex flex-col items-center gap-1 text-center">
               <span className="font-heading text-4xl font-light text-primary-foreground">
-                10+
+                4+
               </span>
               <span className="text-xs uppercase tracking-widest text-primary-foreground/70">
                 Years Experience
@@ -155,7 +155,7 @@ export default function AboutPage() {
                 US &amp; EU
               </span>
               <span className="text-xs uppercase tracking-widest text-primary-foreground/70">
-                Certified
+                Target Markets
               </span>
             </div>
           </div>

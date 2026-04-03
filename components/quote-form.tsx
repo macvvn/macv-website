@@ -19,6 +19,8 @@ interface QuoteFormProps {
 
 export default function QuoteForm({ productName }: QuoteFormProps) {
   const [submitted, setSubmitted] = React.useState(false)
+  const [loading, setLoading] = React.useState(false)
+  const [error, setError] = React.useState<string | null>(null)
   const [formData, setFormData] = React.useState({
     fullName: "",
     companyName: "",
@@ -40,9 +42,23 @@ export default function QuoteForm({ productName }: QuoteFormProps) {
     setFormData((prev) => ({ ...prev, country: value }))
   }
 
-  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+  async function handleSubmit(e: React.BaseSyntheticEvent) {
     e.preventDefault()
-    setSubmitted(true)
+    setLoading(true)
+    setError(null)
+    try {
+      const res = await fetch("/api/quote", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      })
+      if (!res.ok) throw new Error("Failed to send")
+      setSubmitted(true)
+    } catch {
+      setError("Something went wrong. Please try again or email us directly.")
+    } finally {
+      setLoading(false)
+    }
   }
 
   if (submitted) {
@@ -205,8 +221,7 @@ export default function QuoteForm({ productName }: QuoteFormProps) {
         </div>
         <div className="flex flex-col gap-1.5">
           <Label htmlFor="quantityRequired" className="text-sm font-medium">
-            Quantity Required{" "}
-            <span className="font-normal text-muted-foreground">(min 50)</span>
+            Quantity Required
           </Label>
           <Input
             id="quantityRequired"
@@ -250,12 +265,17 @@ export default function QuoteForm({ productName }: QuoteFormProps) {
         after submission.
       </p>
 
+      {error && (
+        <p className="text-sm text-destructive">{error}</p>
+      )}
+
       <Button
         type="submit"
+        disabled={loading}
         size="lg"
         className="w-full rounded-none bg-primary text-primary-foreground hover:bg-primary/85 sm:w-auto"
       >
-        Submit Quote Request
+        {loading ? "Sending…" : "Submit Quote Request"}
       </Button>
     </form>
   )

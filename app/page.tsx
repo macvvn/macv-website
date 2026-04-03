@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
+import { ProductSketch } from "@/components/product-sketch"
 import {
   products,
   getProductsByCategory,
@@ -34,7 +35,7 @@ export default function HomePage() {
       {/* ═══════════════════════════════════════════════════════════════════
           SECTION 1 — HERO
       ═══════════════════════════════════════════════════════════════════ */}
-      <section className="min-h-screen flex flex-col">
+      <section className="min-h-[75vh] flex flex-col">
         {/* Main hero grid */}
         <div className="flex-1 grid lg:grid-cols-2 items-center px-6 md:px-12 lg:px-20 py-24 gap-16">
 
@@ -138,7 +139,7 @@ export default function HomePage() {
         </div>
 
         {/* Ticker / Marquee strip */}
-        <div className="overflow-hidden bg-[#C4622D] text-white py-3" aria-hidden="true">
+        <div className="overflow-hidden bg-[#C4622D] text-white py-5" aria-hidden="true">
           <div className="marquee-track">
             {[tickerText, tickerText, tickerText, tickerText, tickerText, tickerText].map((text, i) => (
               <span
@@ -340,35 +341,12 @@ export default function HomePage() {
           {featured.map((product) => (
             <Link
               key={product.id}
-              href={`/products/${product.slug}`}
+              href={`/products/${product.category}/${product.slug}`}
               className="group flex flex-col border border-border hover:border-foreground/40 transition-colors duration-300"
             >
-              {/* Placeholder sketch area — rectangle with X */}
-              <div className="relative aspect-[4/3] border-b border-border/50 bg-muted/30 overflow-hidden flex items-center justify-center">
-                <svg
-                  viewBox="0 0 200 150"
-                  width="100%"
-                  height="100%"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1"
-                  className="text-foreground/20 absolute inset-0 w-full h-full"
-                  aria-hidden="true"
-                  preserveAspectRatio="none"
-                >
-                  <rect x="0.5" y="0.5" width="199" height="149" />
-                  <line x1="0.5" y1="0.5" x2="199.5" y2="149.5" />
-                  <line x1="199.5" y1="0.5" x2="0.5" y2="149.5" />
-                </svg>
-                <span
-                  className={`relative z-10 font-heading text-lg font-light opacity-25 ${
-                    product.category === "softgoods"
-                      ? "text-[#C4622D]"
-                      : "text-foreground"
-                  }`}
-                >
-                  {product.name}
-                </span>
+              {/* Product sketch thumbnail */}
+              <div className="aspect-[4/3] border-b border-border/50 bg-muted/30 p-8 flex items-center justify-center text-foreground/50 group-hover:text-foreground/70 transition-colors">
+                <ProductSketch subcategory={product.subcategory} slug={product.slug} />
               </div>
 
               {/* Card body */}
@@ -406,7 +384,7 @@ export default function HomePage() {
       {/* ═══════════════════════════════════════════════════════════════════
           SECTION 5 — CTA BANNER
       ═══════════════════════════════════════════════════════════════════ */}
-      <section className="bg-[#1C1C1C] text-white px-6 md:px-12 lg:px-20 py-32">
+      <section className="bg-[#1C1C1C] text-white px-6 md:px-12 lg:px-20 py-20">
         <div className="max-w-3xl mx-auto flex flex-col items-center text-center gap-8">
           <span className="font-sans text-xs tracking-widest uppercase text-white/50">
             Get Started

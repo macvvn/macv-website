@@ -9,6 +9,8 @@ export type Product = {
   leadTime: string
   materials: string[]
   tags: string[]
+  image?: string
+  images?: string[]
 }
 
 export const products: Product[] = [
@@ -19,6 +21,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Apparel",
     slug: "t-shirt",
+    image: "/tshirt.png",
+    images: ["/tshirt.png", "/macv - tshirt image.png"],
     description:
       "Our custom-branded t-shirts are available in a full range of weights, cuts, and sustainable fabric options to suit any brand positioning. Screen print, embroidery, and heat-transfer decoration methods are supported with precise color matching.",
     minOrderQty: 50,
@@ -32,6 +36,7 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Apparel",
     slug: "polo",
+    image: "/polo.png",
     description:
       "Corporate-grade polo shirts engineered for longevity, featuring reinforced collar construction and colourfast piqué knit fabric. Available in a broad colour palette with custom embroidery on chest, sleeve, or back yoke.",
     minOrderQty: 50,
@@ -45,6 +50,7 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Apparel",
     slug: "hoodie",
+    image: "/macv-hoodie.png",
     description:
       "Premium fleece-back hoodies built for high-impact brand visibility through oversized graphics or tonal embroidery placements. Double-needle stitching throughout ensures durability across repeated wash cycles.",
     minOrderQty: 50,
@@ -58,6 +64,7 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Apparel",
     slug: "outerwear",
+    image: "/macv-overwear.png",
     description:
       "Custom outerwear programs covering bombers, coaches jackets, and technical shells with brand-specific lining, hardware, and woven label packages. Full pattern development and size-set sampling included in standard lead time.",
     minOrderQty: 100,
@@ -71,6 +78,7 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Apparel",
     slug: "dressing-gown",
+    image: "/macv-dressing-gown.png",
     description:
       "Luxury-grade custom dressing gowns designed for hospitality, wellness, and gifting programs, with embroidered monograms or woven badges available as standard options. Offered in waffle, terry, and velour constructions to match brand tier.",
     minOrderQty: 100,
@@ -84,6 +92,7 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Apparel",
     slug: "knitting-sweater",
+    image: "/macv-knitting-sweater .png",
     description:
       "Fully fashioned knitwear produced on modern flat-bed machines, accommodating intarsia, jacquard, and cable patterns with integrated brand graphics. Custom gauge, yarn weight, and fibre composition options available for every price-point.",
     minOrderQty: 100,
@@ -99,6 +108,7 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Backpack",
     slug: "school-backpack",
+    image: "/macv-school-backpack.png",
     description:
       "Durable school backpacks constructed with reinforced base panels and ergonomic shoulder straps, ideal for student brand activations and back-to-school corporate gifting. Screen-printed or embroidered branding is placed on the main compartment panel.",
     minOrderQty: 100,
@@ -112,6 +122,7 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Backpack",
     slug: "member-backpack",
+    image: "/macv-member-backpack.png",
     description:
       "Premium slim-profile member backpacks featuring dedicated laptop sleeves, organiser pockets, and full-perimeter zipper access for a refined professional aesthetic. Available with debossed leather patch or woven badge branding.",
     minOrderQty: 100,
@@ -125,6 +136,7 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Backpack",
     slug: "foldable-backpack",
+    image: "/macv-foldable-backpack.png",
     description:
       "Lightweight packable backpacks that fold into an integrated pouch, making them a practical and high-visibility giveaway item for events and retail activations. Full-panel sublimation printing enables photographic-quality brand artwork.",
     minOrderQty: 200,
@@ -140,6 +152,7 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Bag",
     slug: "tote-bag",
+    image: "/macv-tote-bag.png",
     description:
       "Classic open-top tote bags produced in natural canvas, recycled cotton, or non-woven polypropylene with bold one- or two-colour screen-print branding. A versatile and sustainability-forward merchandise staple for retail, events, and gifting.",
     minOrderQty: 200,
@@ -153,6 +166,7 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Bag",
     slug: "sports-bag",
+    image: "/macv-sports-bag.png",
     description:
       "High-capacity sports duffel bags with ventilated shoe compartments, water-bottle pockets, and reinforced grab handles suitable for athletic brand programs. Branding is applied via screen print, heat transfer, or embroidery depending on material selection.",
     minOrderQty: 100,
@@ -166,6 +180,7 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Bag",
     slug: "toiletry-bag",
+    image: "/toiletry-bag macv-toiletry-bag.png",
     description:
       "Lined toiletry pouches with water-resistant interiors and sturdy zip closures, designed for hospitality, travel retail, and wellness brand programs. Interior print, external embroidery, or debossed leather patch branding options available.",
     minOrderQty: 100,
