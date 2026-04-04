@@ -25,6 +25,18 @@ export const metadata: Metadata = {
     shortcut: "/macv-logo-removebg-preview.png",
     apple: "/macv-logo-removebg-preview.png",
   },
+  openGraph: {
+    title: "MACV | Custom Merchandise OEM & ODM",
+    description: "MACV specializes in OEM & ODM trading of soft goods, paper-based packaging, and hard goods. Serving US & EU markets.",
+    images: [{ url: "/macv-open-graph.png", width: 1200, height: 630, alt: "MACV" }],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "MACV | Custom Merchandise OEM & ODM",
+    description: "MACV specializes in OEM & ODM trading of soft goods, paper-based packaging, and hard goods. Serving US & EU markets.",
+    images: ["/macv-open-graph.png"],
+  },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

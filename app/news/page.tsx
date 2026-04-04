@@ -9,15 +9,6 @@ export const metadata: Metadata = {
 
 const articles = [
   {
-    date: "Feb 28, 2025",
-    isoDate: "2025-02-28",
-    category: "Events",
-    title: "Trade Show Recap: ISS Long Beach 2025",
-    excerpt:
-      "We attended ISS Long Beach with a packed schedule of client meetings and product previews. Here are the highlights and key trends we observed on the show floor.",
-    slug: "iss-long-beach-2025",
-  },
-  {
     date: "Feb 10, 2025",
     isoDate: "2025-02-10",
     category: "Compliance",
@@ -27,13 +18,13 @@ const articles = [
     slug: "eu-textile-regulations-2025",
   },
   {
-    date: "Jan 22, 2025",
-    isoDate: "2025-01-22",
+    date: "Jan 22, 2026",
+    isoDate: "2026-01-22",
     category: "Trends",
-    title: "5 Trending Merchandise Items for 2025",
+    title: "5 Trending Merchandise Items for 2026",
     excerpt:
       "From custom drinkware to biodegradable packaging inserts, these are the product categories generating the most demand from brands in our portfolio this year.",
-    slug: "trending-merchandise-2025",
+    slug: "trending-merchandise-2026",
   },
   {
     date: "Jan 8, 2025",
@@ -64,15 +55,6 @@ const articles = [
   },
 ]
 
-const categoryColors: Record<string, string> = {
-  Events: "bg-primary/10 text-primary",
-  Compliance: "bg-primary/10 text-primary",
-  Trends: "bg-primary/10 text-primary",
-  Updates: "bg-primary/10 text-primary",
-  "Company News": "bg-primary/10 text-primary",
-  Sustainability: "bg-primary/10 text-primary",
-  "Product Launch": "bg-primary text-primary-foreground",
-}
 
 export default function NewsPage() {
   return (
@@ -85,7 +67,7 @@ export default function NewsPage() {
           </h1>
           <div className="mt-6 h-px w-16 bg-primary" />
           <p className="mt-6 max-w-xl text-lg text-muted-foreground">
-            Industry insights, product launches, and company news.
+            Stay in the loop with our latest updates, industry trends, and behind-the-scenes news from the MACV team.
           </p>
         </div>
       </section>
@@ -94,7 +76,7 @@ export default function NewsPage() {
       <section className="px-6 pb-16 md:px-16 lg:px-24">
         <div className="mx-auto max-w-5xl">
           <Link
-            href="/news/spring-2025"
+            href="/news/trending-merchandise-2026"
             className="group block border border-border bg-card transition-colors hover:border-primary/40"
           >
             <div className="grid grid-cols-1 lg:grid-cols-2">
@@ -106,255 +88,44 @@ export default function NewsPage() {
                   xmlns="http://www.w3.org/2000/svg"
                   className="w-full max-w-[260px] opacity-80"
                   aria-hidden="true"
+                  stroke="currentColor"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
                 >
-                  {/* Sketch-style clothing on hangers */}
-                  {/* Hanger rod */}
-                  <line
-                    x1="40"
-                    y1="48"
-                    x2="240"
-                    y2="48"
-                    stroke="currentColor"
-                    strokeWidth="1.5"
-                    strokeLinecap="round"
-                    className="text-foreground/30"
-                  />
-                  {/* Hanger hook */}
-                  <path
-                    d="M140 20 Q148 12 148 20 Q148 30 140 34"
-                    stroke="currentColor"
-                    strokeWidth="1.5"
-                    strokeLinecap="round"
-                    fill="none"
-                    className="text-foreground/40"
-                  />
-                  <line
-                    x1="140"
-                    y1="34"
-                    x2="140"
-                    y2="48"
-                    stroke="currentColor"
-                    strokeWidth="1.5"
-                    className="text-foreground/40"
-                  />
-
-                  {/* Item 1: T-shirt (left) */}
-                  <g className="text-primary/50">
-                    <line
-                      x1="72"
-                      y1="48"
-                      x2="72"
-                      y2="52"
-                      stroke="currentColor"
-                      strokeWidth="1.5"
-                    />
-                    {/* hanger shape */}
-                    <path
-                      d="M72 52 Q60 60 52 68"
-                      stroke="currentColor"
-                      strokeWidth="1.2"
-                      strokeLinecap="round"
-                      fill="none"
-                    />
-                    <path
-                      d="M72 52 Q84 60 92 68"
-                      stroke="currentColor"
-                      strokeWidth="1.2"
-                      strokeLinecap="round"
-                      fill="none"
-                    />
-                    {/* body */}
-                    <rect
-                      x="52"
-                      y="68"
-                      width="40"
-                      height="55"
-                      rx="0"
-                      stroke="currentColor"
-                      strokeWidth="1.2"
-                      fill="none"
-                    />
-                    {/* sketch lines */}
-                    <line
-                      x1="56"
-                      y1="80"
-                      x2="56"
-                      y2="118"
-                      stroke="currentColor"
-                      strokeWidth="0.6"
-                      strokeOpacity="0.4"
-                    />
-                    <line
-                      x1="64"
-                      y1="78"
-                      x2="64"
-                      y2="118"
-                      stroke="currentColor"
-                      strokeWidth="0.6"
-                      strokeOpacity="0.4"
-                    />
+                  {/* Tumbler */}
+                  <g strokeWidth="1.5" className="text-primary/50">
+                    <path d="M 48 50 L 40 160 L 82 160 L 74 50 Z" />
+                    <line x1="43" y1="68" x2="78" y2="68" strokeWidth="0.8" />
+                    <ellipse cx="61" cy="50" rx="13" ry="4" />
+                    <ellipse cx="61" cy="160" rx="21" ry="6" />
+                    <path d="M 44 82 Q 36 108 44 134" strokeWidth="1" strokeDasharray="3 3" />
                   </g>
 
-                  {/* Item 2: Dress / longer garment (centre) */}
-                  <g className="text-foreground/50">
-                    <line
-                      x1="140"
-                      y1="48"
-                      x2="140"
-                      y2="56"
-                      stroke="currentColor"
-                      strokeWidth="1.5"
-                    />
-                    <path
-                      d="M140 56 Q125 64 116 72"
-                      stroke="currentColor"
-                      strokeWidth="1.2"
-                      strokeLinecap="round"
-                      fill="none"
-                    />
-                    <path
-                      d="M140 56 Q155 64 164 72"
-                      stroke="currentColor"
-                      strokeWidth="1.2"
-                      strokeLinecap="round"
-                      fill="none"
-                    />
-                    {/* A-line skirt shape */}
-                    <path
-                      d="M116 72 L110 165 L170 165 L164 72 Z"
-                      stroke="currentColor"
-                      strokeWidth="1.2"
-                      fill="none"
-                    />
-                    <line
-                      x1="122"
-                      y1="85"
-                      x2="118"
-                      y2="158"
-                      stroke="currentColor"
-                      strokeWidth="0.6"
-                      strokeOpacity="0.35"
-                    />
-                    <line
-                      x1="132"
-                      y1="83"
-                      x2="129"
-                      y2="160"
-                      stroke="currentColor"
-                      strokeWidth="0.6"
-                      strokeOpacity="0.35"
-                    />
-                    <line
-                      x1="148"
-                      y1="83"
-                      x2="151"
-                      y2="160"
-                      stroke="currentColor"
-                      strokeWidth="0.6"
-                      strokeOpacity="0.35"
-                    />
-                    <line
-                      x1="158"
-                      y1="85"
-                      x2="162"
-                      y2="158"
-                      stroke="currentColor"
-                      strokeWidth="0.6"
-                      strokeOpacity="0.35"
-                    />
+                  {/* Tote bag */}
+                  <g strokeWidth="1.5" className="text-foreground/60">
+                    <rect x="105" y="88" width="90" height="82" rx="2" />
+                    <path d="M 123 88 Q 123 68 150 68 Q 177 68 177 88" />
+                    <line x1="105" y1="112" x2="195" y2="112" strokeWidth="0.8" />
+                    <text x="130" y="138" fontSize="9" fontFamily="serif" fill="currentColor" stroke="none">BRAND</text>
                   </g>
 
-                  {/* Item 3: Jacket (right) */}
-                  <g className="text-primary/60">
-                    <line
-                      x1="208"
-                      y1="48"
-                      x2="208"
-                      y2="54"
-                      stroke="currentColor"
-                      strokeWidth="1.5"
-                    />
-                    <path
-                      d="M208 54 Q196 62 186 70"
-                      stroke="currentColor"
-                      strokeWidth="1.2"
-                      strokeLinecap="round"
-                      fill="none"
-                    />
-                    <path
-                      d="M208 54 Q220 62 230 70"
-                      stroke="currentColor"
-                      strokeWidth="1.2"
-                      strokeLinecap="round"
-                      fill="none"
-                    />
-                    {/* body */}
-                    <rect
-                      x="186"
-                      y="70"
-                      width="44"
-                      height="58"
-                      rx="0"
-                      stroke="currentColor"
-                      strokeWidth="1.2"
-                      fill="none"
-                    />
-                    {/* lapels */}
-                    <path
-                      d="M208 70 L204 86 L208 82 L212 86 L208 70"
-                      stroke="currentColor"
-                      strokeWidth="1"
-                      fill="none"
-                    />
-                    {/* buttons */}
-                    <circle cx="208" cy="94" r="1.5" stroke="currentColor" strokeWidth="1" fill="none" />
-                    <circle cx="208" cy="104" r="1.5" stroke="currentColor" strokeWidth="1" fill="none" />
-                    <circle cx="208" cy="114" r="1.5" stroke="currentColor" strokeWidth="1" fill="none" />
-                    {/* pocket */}
-                    <rect
-                      x="192"
-                      y="100"
-                      width="12"
-                      height="8"
-                      rx="0"
-                      stroke="currentColor"
-                      strokeWidth="0.8"
-                      fill="none"
-                    />
+                  {/* Cap */}
+                  <g strokeWidth="1.5" className="text-primary/60">
+                    <path d="M 210 105 Q 210 78 240 78 Q 270 78 270 105" />
+                    <rect x="203" y="105" width="74" height="10" rx="5" />
+                    <line x1="210" y1="105" x2="270" y2="105" strokeWidth="0.8" />
+                    <path d="M 220 105 Q 240 97 260 105" strokeWidth="0.8" strokeDasharray="3 3" />
                   </g>
-
-                  {/* Label tags */}
-                  <rect
-                    x="68"
-                    y="148"
-                    width="8"
-                    height="12"
-                    stroke="currentColor"
-                    strokeWidth="0.8"
-                    fill="none"
-                    className="text-foreground/25"
-                  />
-                  <line
-                    x1="72"
-                    y1="123"
-                    x2="72"
-                    y2="148"
-                    stroke="currentColor"
-                    strokeWidth="0.6"
-                    strokeDasharray="2 2"
-                    className="text-foreground/20"
-                  />
 
                   {/* Ground line */}
                   <line
                     x1="20"
-                    y1="190"
+                    y1="185"
                     x2="260"
-                    y2="190"
+                    y2="185"
                     stroke="currentColor"
-                    strokeWidth="0.8"
+                    strokeWidth="0.6"
                     strokeOpacity="0.15"
-                    className="text-foreground"
                   />
                 </svg>
               </div>
@@ -362,28 +133,21 @@ export default function NewsPage() {
               {/* Content */}
               <div className="flex flex-col justify-center gap-4 p-8 lg:p-10">
                 <div className="flex items-center gap-3">
-                  <span
-                    className={`inline-block px-2 py-0.5 text-xs font-medium uppercase tracking-wider ${categoryColors["Product Launch"]}`}
-                  >
-                    Product Launch
-                  </span>
                   <time
-                    dateTime="2025-03-15"
+                    dateTime="2026-01-22"
                     className="text-sm text-muted-foreground"
                   >
-                    March 15, 2025
+                    January 22, 2026
                   </time>
                 </div>
                 <h2 className="font-heading text-3xl font-light leading-snug text-foreground group-hover:text-primary transition-colors">
-                  Introducing Our Spring 2025 Sustainable Softgoods Collection
+                  5 Trending Merchandise Items for 2026
                 </h2>
                 <p className="text-base leading-relaxed text-muted-foreground">
-                  Our Spring 2025 softgoods range sets a new benchmark for
-                  eco-conscious branded merchandise, featuring GOTS-certified
-                  organic cotton, recycled polyester blends, and plant-based
-                  dyes. Every piece in the collection ships in compostable
-                  poly-bags and is compliant with both US CPSC and EU REACH
-                  standards.
+                  From custom drinkware to biodegradable packaging inserts,
+                  these are the product categories generating the most demand
+                  from brands in our portfolio — and why they matter for your
+                  next campaign.
                 </p>
                 <div className="mt-2">
                   <span className="inline-flex items-center gap-1 text-sm font-medium text-primary underline underline-offset-4">
@@ -411,11 +175,6 @@ export default function NewsPage() {
 
                 <div className="flex flex-1 flex-col gap-3 p-6">
                   <div className="flex items-center gap-2">
-                    <span
-                      className={`inline-block px-2 py-0.5 text-xs font-medium uppercase tracking-wider ${categoryColors[article.category] ?? "bg-primary/10 text-primary"}`}
-                    >
-                      {article.category}
-                    </span>
                     <time
                       dateTime={article.isoDate}
                       className="text-xs text-muted-foreground"

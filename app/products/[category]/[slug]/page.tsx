@@ -138,25 +138,6 @@ export default async function ProductDetailPage({
               slug={product.slug}
             />
 
-            {/* Tags */}
-            {product.tags.length > 0 && (
-              <div className="flex flex-col gap-3">
-                <p className="text-xs uppercase tracking-widest text-muted-foreground font-sans">
-                  Tags
-                </p>
-                <div className="flex flex-wrap gap-2">
-                  {product.tags.map((tag) => (
-                    <Badge
-                      key={tag}
-                      variant="outline"
-                      className="rounded-none text-xs font-sans px-2.5 py-1 h-auto"
-                    >
-                      {tag}
-                    </Badge>
-                  ))}
-                </div>
-              </div>
-            )}
 
             {/* Materials */}
             {product.materials.length > 0 && (

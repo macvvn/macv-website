@@ -324,14 +324,14 @@ export default function HomePage() {
       {/* ═══════════════════════════════════════════════════════════════════
           SECTION 4 — FEATURED PRODUCTS
       ═══════════════════════════════════════════════════════════════════ */}
-      <section className="px-6 md:px-12 lg:px-20 py-24 border-t border-border">
-        <div className="flex items-end justify-between mb-16">
+      <section className="px-6 md:px-12 lg:px-20 py-24 border-t border-border overflow-hidden">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between mb-16">
           <h2 className="font-heading text-4xl font-light text-foreground">
             Featured Products
           </h2>
           <Link
             href="/products"
-            className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors tracking-wider uppercase underline-offset-4 hover:underline"
+            className="font-sans text-sm text-muted-foreground hover:text-foreground transition-colors tracking-wider uppercase underline-offset-4 hover:underline shrink-0"
           >
             View All →
           </Link>
@@ -345,7 +345,7 @@ export default function HomePage() {
               className="group flex flex-col border border-border hover:border-foreground/40 transition-colors duration-300"
             >
               {/* Product sketch thumbnail */}
-              <div className="aspect-[4/3] border-b border-border/50 bg-muted/30 p-8 flex items-center justify-center text-foreground/50 group-hover:text-foreground/70 transition-colors">
+              <div className="aspect-[4/3] border-b border-border/50 bg-muted/30 p-8 flex items-center justify-center text-foreground/50 group-hover:text-foreground/70 transition-colors overflow-hidden">
                 <ProductSketch subcategory={product.subcategory} slug={product.slug} />
               </div>
 
@@ -418,14 +418,11 @@ export default function HomePage() {
           </div>
 
           {/* Trust strip */}
-          <div className="flex flex-wrap gap-6 justify-center pt-4 font-sans text-xs tracking-widest uppercase text-white/30">
-            <span>Low MOQ</span>
-            <span>&middot;</span>
-            <span>30–45 Day Lead Time</span>
-            <span>&middot;</span>
-            <span>US &amp; EU Compliant</span>
-            <span>&middot;</span>
-            <span>{products.length} Products</span>
+          <div className="grid grid-cols-2 sm:flex sm:flex-wrap gap-x-6 gap-y-3 justify-center pt-4 font-sans text-xs tracking-widest uppercase text-white/30">
+            <span className="text-center">Low MOQ</span>
+            <span className="text-center">30–45 Day Lead Time</span>
+            <span className="text-center">US &amp; EU Compliant</span>
+            <span className="text-center">{products.length} Products</span>
           </div>
         </div>
       </section>
