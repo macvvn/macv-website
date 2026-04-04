@@ -361,10 +361,10 @@ export default function TrendingMerchandise2026Page() {
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
                 {
-                  date: "Feb 10, 2025",
+                  date: "Feb 10, 2026",
                   category: "Compliance",
-                  title: "EU Textile Regulations 2025: What Brands Need to Know",
-                  slug: "/news/eu-textile-regulations-2025",
+                  title: "EU Textile Regulations 2026: What Brands Need to Know",
+                  slug: "/news/eu-textile-regulations-2026",
                 },
                 {
                   date: "Nov 20, 2024",

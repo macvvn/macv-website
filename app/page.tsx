@@ -1,11 +1,10 @@
 import Link from "next/link"
+import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { ProductSketch } from "@/components/product-sketch"
 import {
   products,
   getProductsByCategory,
-  softgoodsSubcategories,
-  hardgoodsSubcategories,
 } from "@/lib/products"
 
 export default function HomePage() {
@@ -35,12 +34,12 @@ export default function HomePage() {
       {/* ═══════════════════════════════════════════════════════════════════
           SECTION 1 — HERO
       ═══════════════════════════════════════════════════════════════════ */}
-      <section className="min-h-[75vh] flex flex-col">
+      <section className="flex flex-col">
         {/* Main hero grid */}
-        <div className="flex-1 grid lg:grid-cols-2 items-center px-6 md:px-12 lg:px-20 py-24 gap-16">
+        <div className="grid lg:grid-cols-[1fr_1fr] lg:min-h-[75vh] items-stretch overflow-hidden">
 
           {/* Left — Copy */}
-          <div className="flex flex-col gap-8 max-w-xl">
+          <div className="flex flex-col justify-center gap-6 px-6 md:px-12 lg:px-20 pt-28 pb-8 lg:pb-24">
             <span className="font-sans text-xs tracking-widest uppercase font-medium text-[#C4622D]">
               Custom Merchandise OEM &amp; ODM
             </span>
@@ -63,78 +62,27 @@ export default function HomePage() {
               >
                 <Link href="/products">Explore Products</Link>
               </Button>
-              <Button
-                asChild
-                variant="outline"
-                className="rounded-none border-foreground text-foreground hover:bg-foreground hover:text-background px-8 py-6 text-sm tracking-wider uppercase font-sans"
-              >
-                <Link href="/about">About Us</Link>
-              </Button>
             </div>
           </div>
 
-          {/* Right — Decorative Merchandise SVG */}
-          <div className="flex items-center justify-center lg:justify-end">
-            <svg
-              viewBox="0 0 400 500"
-              width="400"
-              height="500"
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              stroke="#1C1C1C"
-              strokeWidth="1.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-label="Merchandise illustration showing a t-shirt, tote bag, cap, and hoodie"
-              className="opacity-80 max-w-full"
-            >
-              {/* ── T-SHIRT (top-left) ── */}
-              <path d="M 80 120 L 60 80 L 95 65 Q 120 90 145 65 L 180 80 L 160 120 L 160 200 Q 160 210 150 210 L 90 210 Q 80 210 80 200 Z" />
-              <path d="M 80 120 L 60 80 L 40 95 L 55 130 L 80 125 Z" />
-              <path d="M 160 120 L 180 80 L 200 95 L 185 130 L 160 125 Z" />
-              <path d="M 95 65 Q 120 78 145 65" />
-              <rect x="107" y="140" width="26" height="18" strokeWidth="1" />
-              <line x1="107" y1="140" x2="133" y2="158" strokeWidth="0.8" />
-              <line x1="133" y1="140" x2="107" y2="158" strokeWidth="0.8" />
-
-              {/* ── TOTE BAG (bottom-left) ── */}
-              <rect x="55" y="280" width="130" height="150" />
-              <path d="M 85 280 Q 85 250 100 245 Q 115 240 115 260 L 115 280" />
-              <path d="M 125 280 Q 125 250 140 245 Q 155 240 155 260 L 155 280" />
-              <line x1="55" y1="295" x2="185" y2="295" strokeWidth="1" />
-              <line x1="70" y1="415" x2="170" y2="415" strokeWidth="0.8" />
-              <rect x="85" y="330" width="70" height="8" strokeWidth="0.8" />
-              <rect x="95" y="346" width="50" height="6" strokeWidth="0.8" />
-
-              {/* ── CAP (top-right) ── */}
-              <path d="M 230 160 Q 230 90 310 90 Q 390 90 390 160 L 390 170 L 230 170 Z" />
-              <path d="M 230 168 Q 210 175 215 190 Q 218 200 235 198 L 390 170" />
-              <line x1="310" y1="90" x2="310" y2="168" strokeWidth="0.8" />
-              <line x1="270" y1="96" x2="265" y2="168" strokeWidth="0.8" />
-              <line x1="350" y1="96" x2="355" y2="168" strokeWidth="0.8" />
-              <line x1="230" y1="162" x2="390" y2="162" strokeWidth="0.8" />
-              <circle cx="310" cy="130" r="16" strokeWidth="1" />
-              <path d="M 302 130 L 307 124 L 313 132 L 318 126 L 323 130" strokeWidth="1" />
-              <path d="M 370 168 L 378 175 L 385 175 L 385 180 L 370 180 L 370 168" strokeWidth="1" />
-
-              {/* ── HOODIE (bottom-right) ── */}
-              <path d="M 220 290 L 200 250 L 235 235 Q 250 260 270 235 Q 285 260 310 235 L 345 250 L 325 290 L 325 400 Q 325 410 315 410 L 235 410 Q 225 410 220 400 Z" />
-              <path d="M 220 290 L 200 250 L 178 265 L 195 305 L 220 298 Z" />
-              <path d="M 325 290 L 345 250 L 367 265 L 350 305 L 325 298 Z" />
-              <path d="M 235 235 Q 230 210 245 200 Q 260 192 270 200" />
-              <path d="M 270 200 Q 280 192 295 200 Q 310 210 310 235" />
-              <path d="M 245 355 L 245 380 L 310 380 L 310 355 Q 278 345 245 355 Z" />
-              <line x1="255" y1="200" x2="252" y2="225" strokeWidth="0.8" />
-              <line x1="285" y1="200" x2="288" y2="225" strokeWidth="0.8" />
-              <circle cx="252" cy="228" r="3" strokeWidth="0.8" />
-              <circle cx="288" cy="228" r="3" strokeWidth="0.8" />
-
-              {/* ── Decorative dots ── */}
-              <circle cx="50" cy="250" r="2" strokeWidth="0.8" />
-              <circle cx="200" cy="230" r="2" strokeWidth="0.8" />
-              <circle cx="390" cy="280" r="2" strokeWidth="0.8" />
-              <circle cx="40" cy="460" r="2" strokeWidth="0.8" />
-            </svg>
+          {/* Right — Hero Image (mobile: below text, desktop: right column) */}
+          <div className="w-full aspect-[4/3] relative lg:hidden">
+            <Image
+              src="/macvvietnam-merchandising.png"
+              alt="MACV custom merchandise — t-shirt, tote bag, cap, and hoodie"
+              fill
+              className="object-contain object-center"
+              priority
+            />
+          </div>
+          <div className="relative hidden lg:block pt-28">
+            <Image
+              src="/macvvietnam-merchandising.png"
+              alt="MACV custom merchandise — t-shirt, tote bag, cap, and hoodie"
+              fill
+              className="object-contain object-center"
+              priority
+            />
           </div>
         </div>
 
@@ -167,49 +115,28 @@ export default function HomePage() {
             href="/products?cat=softgoods"
             className="group relative min-h-[400px] flex flex-col justify-between p-10 bg-[#C4622D] text-white overflow-hidden"
           >
-            {/* Background SVG */}
-            <div className="absolute inset-0 flex items-center justify-end pr-8 opacity-15 pointer-events-none">
-              <svg
-                viewBox="0 0 300 300"
-                width="300"
-                height="300"
-                fill="none"
-                stroke="white"
-                strokeWidth="1.5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
+            {/* Background Image */}
+            <div className="absolute inset-0 pointer-events-none">
+              <Image
+                src="/softgoods-merchandise.png"
+                alt=""
+                fill
+                className="object-cover object-center opacity-20"
                 aria-hidden="true"
-              >
-                <path d="M 60 100 L 45 65 L 75 52 Q 95 72 115 52 L 145 65 L 130 100 L 130 165 Q 130 172 122 172 L 68 172 Q 60 172 60 165 Z" />
-                <path d="M 60 100 L 45 65 L 28 78 L 40 108 L 60 103 Z" />
-                <path d="M 130 100 L 145 65 L 162 78 L 150 108 L 130 103 Z" />
-                <path d="M 175 220 L 158 185 L 188 172 Q 200 190 210 172 Q 222 190 232 172 L 262 185 L 245 220 L 245 285 Q 245 292 237 292 L 183 292 Q 175 292 175 285 Z" />
-                <path d="M 175 220 L 158 185 L 140 197 L 153 228 L 175 223 Z" />
-                <path d="M 245 220 L 262 185 L 280 197 L 267 228 L 245 223 Z" />
-                <path d="M 35 250 Q 35 215 80 215 Q 125 215 125 250 L 125 258 L 35 258 Z" />
-                <path d="M 35 255 Q 18 260 20 272 Q 22 280 34 278 L 125 258" />
-                <line x1="80" y1="215" x2="80" y2="256" strokeWidth="0.8" />
-              </svg>
+              />
             </div>
 
             <div className="relative z-10">
-              <p className="font-sans text-xs tracking-widest uppercase text-white/70 mb-4">
-                Category 01
-              </p>
               <h3 className="font-heading text-5xl font-light leading-tight mb-3">
                 Softgoods
               </h3>
-              <p className="font-sans text-sm text-white/80">
-                {softgoods.length} products &middot; {softgoodsSubcategories.length} subcategories
-              </p>
             </div>
 
-            <div className="relative z-10 flex items-end justify-between">
-              <p className="font-sans text-xs tracking-wider uppercase text-white/70 leading-relaxed max-w-xs">
-                {softgoodsSubcategories.slice(0, 5).join(" · ")}
-                {softgoodsSubcategories.length > 5 && " · …"}
+            <div className="relative z-10 flex items-end justify-between gap-6">
+              <p className="font-sans text-sm text-white/80 leading-relaxed max-w-xs">
+                Apparel, bags, headwear, and accessories — fully customised with your branding and available in sustainable materials.
               </p>
-              <span className="text-3xl group-hover:translate-x-2 transition-transform duration-300">
+              <span className="text-3xl shrink-0 group-hover:translate-x-2 transition-transform duration-300">
                 →
               </span>
             </div>
@@ -220,58 +147,28 @@ export default function HomePage() {
             href="/products?cat=hardgoods"
             className="group relative min-h-[400px] flex flex-col justify-between p-10 bg-[#1C1C1C] text-white overflow-hidden"
           >
-            {/* Background SVG */}
-            <div className="absolute inset-0 flex items-center justify-end pr-8 opacity-15 pointer-events-none">
-              <svg
-                viewBox="0 0 300 300"
-                width="300"
-                height="300"
-                fill="none"
-                stroke="white"
-                strokeWidth="1.5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
+            {/* Background Image */}
+            <div className="absolute inset-0 pointer-events-none">
+              <Image
+                src="/hardgoods-merchandise.png"
+                alt=""
+                fill
+                className="object-cover object-center opacity-20"
                 aria-hidden="true"
-              >
-                <rect x="30" y="180" width="120" height="90" rx="2" />
-                <line x1="30" y1="200" x2="150" y2="200" strokeWidth="0.8" />
-                <line x1="30" y1="220" x2="150" y2="220" strokeWidth="0.8" />
-                <line x1="30" y1="240" x2="150" y2="240" strokeWidth="0.8" />
-                <line x1="30" y1="260" x2="150" y2="260" strokeWidth="0.8" />
-                <rect x="180" y="80" width="20" height="180" rx="2" />
-                <path d="M 180 260 L 190 280 L 200 260 Z" />
-                <rect x="180" y="80" width="20" height="20" />
-                <line x1="185" y1="105" x2="185" y2="255" strokeWidth="0.8" />
-                <rect x="40" y="60" width="80" height="100" rx="2" />
-                <circle cx="80" cy="72" r="6" />
-                <line x1="80" y1="50" x2="80" y2="66" strokeWidth="1" />
-                <line x1="60" y1="100" x2="120" y2="100" strokeWidth="0.8" />
-                <line x1="60" y1="115" x2="110" y2="115" strokeWidth="0.8" />
-                <line x1="60" y1="130" x2="105" y2="130" strokeWidth="0.8" />
-                <rect x="195" y="185" width="80" height="30" rx="1" />
-                <line x1="215" y1="185" x2="215" y2="215" strokeWidth="0.8" />
-                <line x1="235" y1="185" x2="235" y2="215" strokeWidth="0.8" />
-                <line x1="255" y1="185" x2="255" y2="215" strokeWidth="0.8" />
-              </svg>
+              />
             </div>
 
             <div className="relative z-10">
-              <p className="font-sans text-xs tracking-widest uppercase text-white/70 mb-4">
-                Category 02
-              </p>
               <h3 className="font-heading text-5xl font-light leading-tight mb-3">
                 Hardgoods
               </h3>
-              <p className="font-sans text-sm text-white/80">
-                {hardgoods.length} products &middot; {hardgoodsSubcategories.length} subcategories
-              </p>
             </div>
 
-            <div className="relative z-10 flex items-end justify-between">
-              <p className="font-sans text-xs tracking-wider uppercase text-white/70 leading-relaxed max-w-xs">
-                {hardgoodsSubcategories.join(" · ")}
+            <div className="relative z-10 flex items-end justify-between gap-6">
+              <p className="font-sans text-sm text-white/80 leading-relaxed max-w-xs">
+                Wooden décor, bamboo items, stationery, and more — quality hardgoods built to carry your brand.
               </p>
-              <span className="text-3xl group-hover:translate-x-2 transition-transform duration-300">
+              <span className="text-3xl shrink-0 group-hover:translate-x-2 transition-transform duration-300">
                 →
               </span>
             </div>
@@ -282,40 +179,74 @@ export default function HomePage() {
       {/* ═══════════════════════════════════════════════════════════════════
           SECTION 3 — WHY CHOOSE US
       ═══════════════════════════════════════════════════════════════════ */}
-      <section className="px-6 md:px-12 lg:px-20 py-24 border-t border-border">
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-border">
+      <section className="bg-[#1C1C1C] text-white px-6 md:px-12 lg:px-20 py-24">
+        {/* Header */}
+        <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-16">
+          <div>
+            <span className="font-sans text-xs tracking-widest uppercase text-white/40 mb-3 block">
+              Why MACV
+            </span>
+            <h2 className="font-heading text-4xl md:text-5xl font-light leading-tight">
+              Built for Brands That{" "}
+              <em className="italic text-[#C4622D]">Move Fast</em>
+            </h2>
+          </div>
+          <p className="font-sans text-sm text-white/50 max-w-xs leading-relaxed">
+            From brief to delivery — everything your brand needs to launch merchandise at scale.
+          </p>
+        </div>
+
+        {/* Cards grid */}
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10">
           {[
             {
-              num: "01",
+              stat: "Asia",
+              statSub: "Manufacturing",
               title: "Global Supply Chain",
               body: "Trusted manufacturing partners across Asia with rigorous quality control and full supply chain transparency from sampling to delivery.",
             },
             {
-              num: "02",
+              stat: "Low",
+              statSub: "MOQ",
               title: "Low MOQ",
-              body: "We offer flexible minimum order quantities tailored to your product type, making custom branding accessible to both emerging and established brands.",
+              body: "Flexible minimum order quantities tailored to your product type, making custom branding accessible to both emerging and established brands.",
             },
             {
-              num: "03",
-              title: "30–45 Day Lead Time",
+              stat: "30–45",
+              statSub: "Day Lead Time",
+              title: "Fast Turnaround",
               body: "Streamlined production scheduling and dedicated account management keep your timelines on track from artwork approval to dispatch.",
             },
             {
-              num: "04",
-              title: "US & EU Compliant",
+              stat: "US & EU",
+              statSub: "Certified",
+              title: "Fully Compliant",
               body: "All products are tested and certified to meet applicable US (CPSC, ASTM) and EU (CE, REACH) regulatory requirements as standard.",
             },
           ].map((feature) => (
-            <div key={feature.num} className="px-8 py-12 first:pl-0 last:pr-0">
-              <p className="font-heading text-6xl font-light text-muted-foreground/25 mb-6 leading-none select-none">
-                {feature.num}
-              </p>
-              <h3 className="font-heading text-xl font-light text-foreground mb-3">
-                {feature.title}
-              </h3>
-              <p className="font-sans text-sm text-muted-foreground leading-relaxed">
-                {feature.body}
-              </p>
+            <div key={feature.title} className="bg-[#1C1C1C] p-8 flex flex-col gap-6 group hover:bg-[#242424] transition-colors">
+              {/* Stat */}
+              <div>
+                <p className="font-heading text-4xl font-light text-white leading-none">
+                  {feature.stat}
+                </p>
+                <p className="font-sans text-xs tracking-widest uppercase text-white/40 mt-1">
+                  {feature.statSub}
+                </p>
+              </div>
+
+              {/* Divider */}
+              <div className="h-px bg-white/10 group-hover:bg-[#C4622D]/40 transition-colors" />
+
+              {/* Text */}
+              <div>
+                <h3 className="font-heading text-lg font-light text-white mb-2">
+                  {feature.title}
+                </h3>
+                <p className="font-sans text-sm text-white/50 leading-relaxed">
+                  {feature.body}
+                </p>
+              </div>
             </div>
           ))}
         </div>

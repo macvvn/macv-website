@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Image from "next/image"
 
 export const metadata: Metadata = {
   title: "About MACV | OEM & ODM Trading Specialist",
@@ -10,26 +11,49 @@ export default function AboutPage() {
   return (
     <main className="bg-background text-foreground">
       {/* ── Hero ─────────────────────────────────────────────────────── */}
-      <section className="px-6 pt-28 pb-16 md:px-16 lg:px-24">
-        <div className="mx-auto max-w-5xl">
-          <h1 className="font-heading text-6xl font-light leading-tight tracking-tight text-foreground">
-            About MACV
-          </h1>
-          <div className="mt-6 h-px w-16 bg-primary" />
-          <p className="mt-6 max-w-xl text-lg text-muted-foreground">
-            OEM &amp; ODM trading specialist in soft goods, paper-based packaging, and hard goods, serving US &amp; EU markets.
-          </p>
+      <section className="relative overflow-hidden mt-[100px]">
+        {/* Background image */}
+        <div className="absolute inset-0">
+          <Image
+            src="/macv-vietnam-about-us.png"
+            alt=""
+            fill
+            className="object-cover object-center"
+            priority
+            aria-hidden="true"
+          />
+          <div className="absolute inset-0 bg-background/40" />
+        </div>
+
+        {/* Content */}
+        <div className="relative z-10 px-6 pt-16 pb-16 md:px-16 lg:px-24">
+          <div className="mx-auto max-w-5xl flex flex-col items-center text-center">
+            <h1 className="font-heading text-6xl font-light leading-tight tracking-tight text-foreground">
+              About MACV
+            </h1>
+            <p className="mt-6 max-w-xl text-lg text-foreground">
+              OEM &amp; ODM trading specialist in soft goods, paper-based packaging, and hard goods, serving US &amp; EU markets.
+            </p>
+          </div>
         </div>
       </section>
 
       {/* ── Story Section ─────────────────────────────────────────────── */}
       <section className="px-6 py-16 md:px-16 lg:px-24">
         <div className="mx-auto grid max-w-5xl grid-cols-1 gap-12 md:grid-cols-2 md:gap-16">
-          {/* Left: italic quote */}
-          <div className="flex items-start">
+          {/* Left: italic quote + image */}
+          <div className="flex flex-col gap-6">
             <blockquote className="font-heading text-3xl font-light italic leading-snug text-foreground">
               "Quality, efficiency, and flexibility, with the agility to serve businesses of every size."
             </blockquote>
+            <div className="relative w-full aspect-[4/3] overflow-hidden mt-6">
+              <Image
+                src="/macv-warehouse.jpg"
+                alt="MACV warehouse"
+                fill
+                className="object-cover object-center"
+              />
+            </div>
           </div>
 
           {/* Right: company copy */}
@@ -170,7 +194,8 @@ export default function AboutPage() {
           </h2>
           <div className="mt-2 h-px w-10 bg-primary" />
 
-          <div className="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          {/* Timeline */}
+          <div className="mt-16 flex flex-col lg:flex-row">
             {[
               {
                 step: "01",
@@ -196,18 +221,29 @@ export default function AboutPage() {
                 description:
                   "Every batch undergoes QC inspection before shipping. We handle freight, customs documentation, and final delivery to your door.",
               },
-            ].map((item) => (
-              <div key={item.step} className="flex flex-col gap-4">
-                <div className="font-heading text-5xl font-light text-primary/30">
-                  {item.step}
+            ].map((item, i, arr) => (
+              <div key={item.step} className="flex lg:flex-col flex-1 group">
+                {/* Connector row (step circle + horizontal line) */}
+                <div className="flex lg:flex-row flex-col items-center lg:items-start">
+                  {/* Circle */}
+                  <div className="shrink-0 w-10 h-10 rounded-full border-2 border-primary bg-background flex items-center justify-center z-10">
+                    <span className="font-sans text-xs font-medium text-primary tracking-wider">{item.step}</span>
+                  </div>
+                  {/* Line to next step */}
+                  {i < arr.length - 1 && (
+                    <div className="lg:flex-1 lg:h-px lg:w-auto h-8 w-px bg-border lg:mt-[19px] mx-auto lg:mx-0" />
+                  )}
                 </div>
-                <div className="h-px w-full bg-border" />
-                <h3 className="font-heading text-xl font-light text-foreground">
-                  {item.title}
-                </h3>
-                <p className="text-sm leading-relaxed text-muted-foreground">
-                  {item.description}
-                </p>
+
+                {/* Card content */}
+                <div className="lg:mt-6 ml-5 lg:ml-0 pb-10 lg:pb-0 lg:pr-8 flex flex-col gap-2">
+                  <h3 className="font-heading text-lg font-light text-foreground">
+                    {item.title}
+                  </h3>
+                  <p className="text-sm leading-relaxed text-muted-foreground">
+                    {item.description}
+                  </p>
+                </div>
               </div>
             ))}
           </div>

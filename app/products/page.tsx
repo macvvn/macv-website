@@ -297,7 +297,7 @@ function ProductCard({ product }: { product: Product }) {
       href={`/products/${product.category}/${product.slug}`}
       className="group flex flex-col border border-border bg-card hover:border-foreground/30 transition-colors duration-200"
     >
-      <div className="relative aspect-square border-b border-border bg-muted/30 overflow-hidden">
+      <div className="relative aspect-square border-b border-border bg-background overflow-hidden">
         {product.image ? (
           <>
             {/* Primary image */}
@@ -379,22 +379,35 @@ export default async function ProductsPage({
   return (
     <div className="min-h-screen bg-background">
       {/* Page Header */}
-      <div className="border-b border-border bg-muted/20">
-        <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
-          <div className="max-w-2xl">
-            <div className="h-px w-12 bg-primary mb-6" />
+      <div className="border-b border-border">
+        {/* Banner */}
+        <div className="relative overflow-hidden mt-[100px]">
+          <div className="absolute inset-0">
+            <Image
+              src="/macvvietnam-our-products.png"
+              alt=""
+              fill
+              className="object-cover object-center"
+              priority
+              aria-hidden="true"
+            />
+            <div className="absolute inset-0 bg-background/40" />
+          </div>
+          <div className="relative z-10 mx-auto max-w-7xl px-6 py-16 lg:px-8 flex flex-col items-center text-center">
             <h1 className="font-heading text-6xl font-light text-foreground leading-none mb-4">
               Our Products
             </h1>
-            <p className="text-base text-muted-foreground font-sans leading-relaxed">
+            <p className="text-base text-foreground font-sans leading-relaxed max-w-2xl">
               Custom-manufactured softgoods and hardgoods for brand merchandise programs.
               Every product is available with bespoke branding, custom colourways, and full
               sampling before production.
             </p>
           </div>
+        </div>
 
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
           {/* Category Filter Tabs */}
-          <div className="mt-8 flex flex-wrap gap-2">
+          <div className="flex items-center gap-0 border-b border-border">
             {[
               { label: "All", href: "/products" },
               { label: "Softgoods", href: "/products?cat=softgoods" },
@@ -407,10 +420,10 @@ export default async function ProductsPage({
                   key={label}
                   href={href}
                   className={[
-                    "inline-flex items-center px-5 py-2 text-sm font-sans font-medium border transition-colors",
+                    "relative px-6 py-4 text-sm font-sans tracking-wider uppercase transition-colors",
                     isActive
-                      ? "bg-foreground text-background border-foreground"
-                      : "bg-transparent text-foreground border-border hover:border-foreground/50 hover:bg-muted/40",
+                      ? "text-primary after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-primary"
+                      : "text-muted-foreground hover:text-foreground",
                   ].join(" ")}
                 >
                   {label}
@@ -534,9 +547,9 @@ export default async function ProductsPage({
                   {filtered.length} product{filtered.length !== 1 ? "s" : ""}
                   {sub ? ` in ${decodeURIComponent(sub)}` : cat ? ` in ${cat.charAt(0).toUpperCase() + cat.slice(1)}` : ""}
                 </p>
-                <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-px bg-border border border-border">
+                <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
                   {filtered.map((product) => (
-                    <div key={product.id} className="bg-background">
+                    <div key={product.id}>
                       <ProductCard product={product} />
                     </div>
                   ))}
