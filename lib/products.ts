@@ -213,8 +213,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Bag",
     slug: "shoulder-bag",
-    image: "/shoulder-bags.png",
-    images: ["/shoulder-bags.png", "/macv-shoulder-bags.png"],
+    image: "/shoulder-bag-merchandise.png",
+    images: ["/shoulder-bag-merchandise.png", "/macv-shoulder-bags.png"],
     description:
       "Structured shoulder bags with magnetic snap closures and interior organisers, positioned for premium brand gifting and fashion-forward merchandise collections. Debossed or laser-engraved hardware and custom lining prints elevate the unboxing experience.",
     minOrderQty: 100,
@@ -228,6 +228,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Bag",
     slug: "cooler-bag",
+    image: "/can-cooler.png",
+    images: ["/can-cooler.png", "/cooler-bag.jpg"],
     description:
       "Insulated cooler bags with food-grade PEVA lining and leak-proof sealed zippers, perfect for food & beverage brand activations and summer promotional campaigns. External branding panels accommodate large-format screen print or heat-transfer artwork.",
     minOrderQty: 100,
@@ -241,6 +243,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Bag",
     slug: "wine-bag",
+    image: "/wine-bag.jpg",
+    images: ["/wine-bag.jpg", "/macv-wine-bag.jpg"],
     description:
       "Single and double-bottle wine carriers with padded dividers and reinforced handles, crafted for premium gifting, hospitality, and corporate entertainment programs. Foil stamp or screen-print branding on jute, canvas, or non-woven materials.",
     minOrderQty: 200,
@@ -256,6 +260,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Headwear",
     slug: "cap",
+    image: "/cap-merchanise.jpg",
+    images: ["/cap-merchanise.jpg", "/macv-cap.jpg", "/macv-vietnam-cap.jpg"],
     description:
       "Structured and unstructured 5- and 6-panel caps produced in a full range of colourways with front-panel embroidery, woven patch, or 3D puff decoration options. Custom woven sweatbands, snap-back or flex-fit closures, and under-brim prints available.",
     minOrderQty: 50,
@@ -269,6 +275,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Headwear",
     slug: "bucket-hat",
+    image: "/bucket-hat.png",
+    images: ["/bucket-hat.png", "/macv-bucket-hat.jpg"],
     description:
       "Reversible and single-fabric bucket hats suitable for outdoor brand activations, streetwear collections, and summer promotional programs. All-over sublimation, embroidery, or screen print on brim and crown panels.",
     minOrderQty: 50,
@@ -284,6 +292,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Beanie",
     slug: "beanie-with-pompom",
+    image: "/macv-vietnam-beanie.png",
+    images: ["/macv-vietnam-beanie.png", "/beanie-macv-merchandising.png"],
     description:
       "Knitted cuffed beanies with removable or fixed faux-fur or yarn pompoms, designed for seasonal gifting programs and outdoor lifestyle brand merchandise. Jacquard brand intarsia and custom woven labels are standard branding methods.",
     minOrderQty: 100,
@@ -297,6 +307,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Beanie",
     slug: "skull-beanie",
+    image: "/skull-beanie.png",
+    images: ["/skull-beanie.png", "/macv-skull-beanie.jpg"],
     description:
       "Slim-fit skull beanies in fine-gauge knit construction, offering a sleek and modern silhouette for streetwear and lifestyle brand programs. Woven label, embroidery patch, or custom knit jacquard branding placement options available.",
     minOrderQty: 100,
@@ -312,6 +324,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Scarf",
     slug: "winter-scarf",
+    image: "/merchandising-winter-scarf.jpg",
+    images: ["/merchandising-winter-scarf.jpg", "/macv-winter-scarf.jpg"],
     description:
       "Woven and knitted winter scarves in a wide range of fibres, from standard acrylic to luxury merino and cashmere blends, suited to premium gifting and retail programs. Custom fringe lengths, woven borders, and all-over jacquard patterns with brand graphics.",
     minOrderQty: 100,
@@ -325,6 +339,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Scarf",
     slug: "summer-scarf",
+    image: "/summer-scarf.webp",
+    images: ["/summer-scarf.webp", "/macv-sumer-scarf.jpg"],
     description:
       "Lightweight woven and printed scarves in cotton, silk, and modal fabrics, ideal for fashion brands, hospitality programs, and seasonal gifting collections. Digital print or screen print with custom edge-roll finishing available.",
     minOrderQty: 100,
@@ -340,6 +356,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Towels",
     slug: "sports-towel",
+    image: "/sport-towel.jpg",
+    images: ["/sport-towel.jpg", "/sport-tower-merchandise.jpg"],
     description:
       "Quick-dry microfibre sports towels with mesh carry pouches, engineered for gym, sports, and wellness brand merchandise programs. Sublimation, screen print, or woven border branding with anti-bacterial treatment options available.",
     minOrderQty: 100,
@@ -353,6 +371,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Towels",
     slug: "cotton-towel",
+    image: "/macv-cotton-towel.jpg",
+    images: ["/macv-cotton-towel.jpg", "/macv-cotton-towel.webp"],
     description:
       "Ring-spun and combed cotton terry towels in bath, hand, and face sizes, produced for hospitality, spa, and premium gifting brand programs. Embroidered logos or jacquard woven borders deliver a refined, permanent branding solution.",
     minOrderQty: 100,
@@ -368,6 +388,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Rain Coat",
     slug: "rain-coat",
+    image: "/rain-coat.jpg",
+    images: ["/rain-coat.jpg", "/rain-coat-macv.jpg"],
     description:
       "Waterproof and wind-resistant rain coats with taped seams, packable hoods, and DWR-treated shell fabrics suitable for outdoor events and technical lifestyle brand programs. Custom colourways, lining prints, and full branding packages available.",
     minOrderQty: 100,
@@ -383,6 +405,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Umbrella",
     slug: "umbrella",
+    image: "/macv-umbrella.jpg",
+    images: ["/macv-umbrella.jpg", "/umbrella-merchandise.webp"],
     description:
       "Auto-open compact and full-size golf umbrellas with fibreglass frames, windproof canopy construction, and full-panel digital print or screen print branding. Available with wooden, rubberised, or branded handle options.",
     minOrderQty: 100,
@@ -398,6 +422,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Plush Toy",
     slug: "plush-toy",
+    image: "/plush-toy-macv.avif",
+    images: ["/plush-toy-macv.avif", "/plush-toy.avif"],
     description:
       "Custom-designed plush toys and mascots produced to brand specifications, meeting EN71 and ASTM F963 toy safety standards for US and EU markets. Embroidered details, woven labels, and swing tag branding packages included as standard.",
     minOrderQty: 200,
@@ -413,6 +439,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Pillow Case",
     slug: "pillow-case",
+    image: "/pillow-case.jpg",
+    images: ["/pillow-case.jpg", "/pillow-case-macv.webp"],
     description:
       "Custom-printed pillow cases in percale and sateen cotton weaves, ideal for hospitality, home-lifestyle brand collections, and luxury gifting programs. Digital direct-to-fabric printing enables photographic-quality artwork reproduction.",
     minOrderQty: 100,
@@ -428,6 +456,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Socks",
     slug: "socks",
+    image: "/socks-macv.webp",
+    images: ["/socks-macv.webp", "/socks-merchandise.webp"],
     description:
       "Custom knitted crew, ankle, and no-show socks with fully integrated jacquard brand graphics produced on modern computerised knitting machines. Available in combed cotton, merino, and recycled yarn blends with custom packaging options.",
     minOrderQty: 200,
@@ -443,6 +473,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Woven Patch",
     slug: "woven-patch",
+    image: "/woven-patch.jpg",
+    images: ["/woven-patch.jpg", "/woven-patch-macv.jpg"],
     description:
       "High-definition woven patches produced on shuttle looms, replicating fine-line brand artwork with exceptional colour fidelity and tactile texture. Merrow border, laser-cut, and iron-on backing options available for apparel and accessories application.",
     minOrderQty: 200,
@@ -456,6 +488,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Embroidery Patch",
     slug: "embroidery-patch",
+    image: "/embroidery-patch.jpg",
+    images: ["/embroidery-patch.jpg", "/embroidery-patch-macv.jpg"],
     description:
       "Precision-digitised embroidery patches crafted on modern multi-head embroidery machines with up to 15 thread colours and 3D raised puff fill options. Sew-on, iron-on, and Velcro backing types available for flexible application across product categories.",
     minOrderQty: 200,
@@ -471,6 +505,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Pet Product",
     slug: "dog-walking-street-bag",
+    image: "/dog-walking-street-bag.webp",
+    images: ["/dog-walking-street-bag.webp", "/dog-walking-street-bag-merchandise.jpg"],
     description:
       "Functional multi-pocket dog walking bags with integrated waste bag dispenser, treat pouches, and cross-body carry options for pet lifestyle brand programs. Screen print or embroidery branding on outer panel with durable, easy-clean fabric construction.",
     minOrderQty: 100,
@@ -484,6 +520,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Pet Product",
     slug: "pet-bandana",
+    image: "/pet-bandana.jpg",
+    images: ["/pet-bandana.jpg", "/pet-bandana-merchandise.jpg"],
     description:
       "Soft cotton and bamboo blend pet bandanas available in slide-on collar and tie styles, produced for pet lifestyle brands, subscription boxes, and promotional giveaways. Screen print or digital print branding with custom packaging available.",
     minOrderQty: 200,
@@ -533,6 +571,8 @@ export const products: Product[] = [
     category: "hardgoods",
     subcategory: "Paper",
     slug: "packaging",
+    image: "/packaging-macv.webp",
+    images: ["/packaging-macv.webp", "/packaging-merchandise.jpg"],
     description:
       "Custom brand packaging solutions including rigid gift boxes, folding cartons, mailer boxes, and tissue paper with full CMYK or Pantone-matched offset print. Structural design, dieline development, and sampling are included in the production workflow.",
     minOrderQty: 200,
@@ -548,6 +588,8 @@ export const products: Product[] = [
     category: "hardgoods",
     subcategory: "Paper",
     slug: "hangtag",
+    image: "/macv-handtag.webp",
+    images: ["/macv-handtag.webp", "/hang-tag.jpg"],
     description:
       "Premium hangtags produced on 350–400gsm board stocks with offset, digital, or letterpress print and a wide range of finishing options including foil stamp, emboss, and spot UV. Custom die-cutting, eyelet fitting, and cord or ribbon attachment available.",
     minOrderQty: 500,
@@ -563,6 +605,8 @@ export const products: Product[] = [
     category: "hardgoods",
     subcategory: "Paper",
     slug: "price-tag",
+    image: "/price-tag.jpg",
+    images: ["/price-tag.jpg", "/macv-price-tag.jpg"],
     description:
       "Custom-printed price tags in a range of board weights and sizes, with barcode, variable data, and sequential numbering capabilities for retail and wholesale merchandise programs. Adhesive, string, and heat-seal attachment options supported.",
     minOrderQty: 500,
@@ -578,6 +622,8 @@ export const products: Product[] = [
     category: "hardgoods",
     subcategory: "Paper",
     slug: "flyer",
+    image: "/flyer-printing.jpg",
+    images: ["/flyer-printing.jpg", "/flyer-merchandising.jpg"],
     description:
       "High-impact promotional flyers produced via offset or digital print on a range of coated and uncoated stocks from 100gsm to 350gsm, with options for single- or double-sided print. Matt, gloss, and soft-touch laminate finishing options available.",
     minOrderQty: 500,
@@ -593,6 +639,8 @@ export const products: Product[] = [
     category: "hardgoods",
     subcategory: "Pen",
     slug: "pen",
+    image: "/pen-merchandise.avif",
+    images: ["/pen-merchandise.avif", "/pen-macv.jpg"],
     description:
       "Custom branded ballpoint, rollerball, and gel pens available in metal and eco-friendly bamboo or recycled plastic barrel constructions for corporate gifting and desk merchandise programs. Laser engraving, screen print, and barrel wrap decoration supported.",
     minOrderQty: 200,
