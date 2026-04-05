@@ -51,7 +51,7 @@ export default function HomePage() {
             </h1>
 
             <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed max-w-md">
-              From concept to delivery — custom softgoods and hardgoods for
+              From concept to delivery — custom soft goods and hard goods for
               brands across the US&nbsp;&amp;&nbsp;EU.
             </p>
 
@@ -128,7 +128,7 @@ export default function HomePage() {
 
             <div className="relative z-10">
               <h3 className="font-heading text-5xl font-light leading-tight mb-3">
-                Softgoods
+                Soft goods
               </h3>
             </div>
 
@@ -160,13 +160,13 @@ export default function HomePage() {
 
             <div className="relative z-10">
               <h3 className="font-heading text-5xl font-light leading-tight mb-3">
-                Hardgoods
+                Hard goods
               </h3>
             </div>
 
             <div className="relative z-10 flex items-end justify-between gap-6">
               <p className="font-sans text-sm text-white/80 leading-relaxed max-w-xs">
-                Wooden décor, bamboo items, stationery, and more — quality hardgoods built to carry your brand.
+                Wooden décor, bamboo items, stationery, and more — quality hard goods built to carry your brand.
               </p>
               <span className="text-3xl shrink-0 group-hover:translate-x-2 transition-transform duration-300">
                 →
@@ -275,9 +275,36 @@ export default function HomePage() {
               href={`/products/${product.category}/${product.slug}`}
               className="group flex flex-col border border-border hover:border-foreground/40 transition-colors duration-300"
             >
-              {/* Product sketch thumbnail */}
-              <div className="aspect-[4/3] border-b border-border/50 bg-muted/30 p-8 flex items-center justify-center text-foreground/50 group-hover:text-foreground/70 transition-colors overflow-hidden">
-                <ProductSketch subcategory={product.subcategory} slug={product.slug} />
+              {/* Product thumbnail */}
+              <div className="relative aspect-square border-b border-border/50 bg-background overflow-hidden">
+                {product.image ? (
+                  <>
+                    <Image
+                      src={product.image}
+                      alt={product.name}
+                      width={400}
+                      height={400}
+                      className={`w-full h-full object-cover transition-opacity duration-500 ease-in-out ${
+                        product.images && product.images.length > 1
+                          ? "opacity-100 group-hover:opacity-0"
+                          : ""
+                      }`}
+                    />
+                    {product.images && product.images[1] && (
+                      <Image
+                        src={product.images[1]}
+                        alt={`${product.name} alternate`}
+                        width={400}
+                        height={400}
+                        className="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out"
+                      />
+                    )}
+                  </>
+                ) : (
+                  <div className="w-full h-full flex items-center justify-center p-8 text-foreground/50 group-hover:text-foreground/70 transition-colors">
+                    <ProductSketch subcategory={product.subcategory} slug={product.slug} />
+                  </div>
+                )}
               </div>
 
               {/* Card body */}

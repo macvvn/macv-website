@@ -37,6 +37,7 @@ export const products: Product[] = [
     subcategory: "Apparel",
     slug: "polo",
     image: "/polo.png",
+    images: ["/polo.png", "/women-polo-merchandise.png"],
     description:
       "Corporate-grade polo shirts engineered for longevity, featuring reinforced collar construction and colourfast piqué knit fabric. Available in a broad colour palette with custom embroidery on chest, sleeve, or back yoke.",
     minOrderQty: 50,
@@ -51,6 +52,7 @@ export const products: Product[] = [
     subcategory: "Apparel",
     slug: "hoodie",
     image: "/macv-hoodie.png",
+    images: ["/macv-hoodie.png", "/hoodie-merchandise.png"],
     description:
       "Premium fleece-back hoodies built for high-impact brand visibility through oversized graphics or tonal embroidery placements. Double-needle stitching throughout ensures durability across repeated wash cycles.",
     minOrderQty: 50,
@@ -65,6 +67,7 @@ export const products: Product[] = [
     subcategory: "Apparel",
     slug: "outerwear",
     image: "/macv-overwear.png",
+    images: ["/macv-overwear.png", "/macv-jacket.jpg"],
     description:
       "Custom outerwear programs covering bombers, coaches jackets, and technical shells with brand-specific lining, hardware, and woven label packages. Full pattern development and size-set sampling included in standard lead time.",
     minOrderQty: 100,
@@ -152,7 +155,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Bag",
     slug: "tote-bag",
-    image: "/macv-tote-bag.png",
+    image: "/macv-totebags.png",
+    images: ["/macv-totebags.png", "/macv-tote-bag.png"],
     description:
       "Classic open-top tote bags produced in natural canvas, recycled cotton, or non-woven polypropylene with bold one- or two-colour screen-print branding. A versatile and sustainability-forward merchandise staple for retail, events, and gifting.",
     minOrderQty: 200,
@@ -194,6 +198,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Bag",
     slug: "cross-body-bag",
+    image: "/crossbody-bag.jpeg",
+    images: ["/crossbody-bag.jpeg", "/macv-crossbodybag.png"],
     description:
       "Compact cross-body bags with adjustable straps and multiple zip pockets, ideal for lifestyle brand merchandise programs targeting urban and travel audiences. Available in a full range of colourways with woven label or embroidered logo application.",
     minOrderQty: 100,
@@ -207,6 +213,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Bag",
     slug: "shoulder-bag",
+    image: "/shoulder-bags.png",
+    images: ["/shoulder-bags.png", "/macv-shoulder-bags.png"],
     description:
       "Structured shoulder bags with magnetic snap closures and interior organisers, positioned for premium brand gifting and fashion-forward merchandise collections. Debossed or laser-engraved hardware and custom lining prints elevate the unboxing experience.",
     minOrderQty: 100,
@@ -491,6 +499,8 @@ export const products: Product[] = [
     category: "hardgoods",
     subcategory: "Wooden Décor",
     slug: "basic-wooden-decor-product",
+    image: "/wood-decor-merchandise.jpg",
+    images: ["/wood-decor-merchandise.jpg", "/wood-decor.jpg"],
     description:
       "Handcrafted wooden décor items including keyrings, coasters, photo frames, and desk organisers with laser engraving or screen print brand decoration. Produced from sustainably sourced pine, MDF, and plywood with natural oil or lacquer finishes.",
     minOrderQty: 100,
@@ -506,6 +516,8 @@ export const products: Product[] = [
     category: "hardgoods",
     subcategory: "Bamboo",
     slug: "bamboo-wooden-product",
+    image: "/bamboo-wooden-merchandise.jpg",
+    images: ["/bamboo-wooden-merchandise.jpg", "/bamboo-wooden.jpg"],
     description:
       "Eco-credential bamboo merchandise including cutting boards, travel cutlery sets, notebooks with bamboo covers, and desk accessories with precision laser-engraved branding. Bamboo is certified sustainable and appeals to environmentally-positioned brand programs.",
     minOrderQty: 100,

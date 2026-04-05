@@ -8,8 +8,8 @@ const companyLinks = [
 ]
 
 const productLinks = [
-  { href: "/products/softgoods", label: "Softgoods" },
-  { href: "/products/hardgoods", label: "Hardgoods" },
+  { href: "/products/softgoods", label: "Soft goods" },
+  { href: "/products/hardgoods", label: "Hard goods" },
   { href: "/products", label: "View All" },
 ]
 
@@ -31,7 +31,7 @@ export default function Footer() {
               />
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-[220px]">
-              Custom merchandise for brands that care about quality. Softgoods, hardgoods, and beyond.
+              Custom merchandise for brands that care about quality. Soft goods, hard goods, and beyond.
             </p>
             <p className="text-xs text-muted-foreground tracking-wider uppercase mt-2">
               Serving US &amp; EU Markets

@@ -398,7 +398,7 @@ export default async function ProductsPage({
               Our Products
             </h1>
             <p className="text-base text-foreground font-sans leading-relaxed max-w-2xl">
-              Custom-manufactured softgoods and hardgoods for brand merchandise programs.
+              Custom-manufactured soft goods and hard goods for brand merchandise programs.
               Every product is available with bespoke branding, custom colourways, and full
               sampling before production.
             </p>
@@ -409,12 +409,12 @@ export default async function ProductsPage({
           {/* Category Filter Tabs */}
           <div className="flex items-center gap-0 border-b border-border">
             {[
-              { label: "All", href: "/products" },
-              { label: "Softgoods", href: "/products?cat=softgoods" },
-              { label: "Hardgoods", href: "/products?cat=hardgoods" },
-            ].map(({ label, href }) => {
+              { label: "All", cat: null, href: "/products" },
+              { label: "Soft goods", cat: "softgoods", href: "/products?cat=softgoods" },
+              { label: "Hard goods", cat: "hardgoods", href: "/products?cat=hardgoods" },
+            ].map(({ label, cat: tabCat, href }) => {
               const isActive =
-                label === "All" ? !cat : cat === label.toLowerCase()
+                tabCat === null ? !cat : cat === tabCat
               return (
                 <Link
                   key={label}
@@ -444,7 +444,7 @@ export default async function ProductsPage({
                 <div>
                   {!cat && (
                     <p className="text-xs uppercase tracking-widest text-muted-foreground font-sans mb-3">
-                      Softgoods
+                      Soft goods
                     </p>
                   )}
                   <ul className="flex flex-col gap-0.5">
@@ -474,7 +474,7 @@ export default async function ProductsPage({
                 <div>
                   {!cat && (
                     <p className="text-xs uppercase tracking-widest text-muted-foreground font-sans mb-3">
-                      Hardgoods
+                      Hard goods
                     </p>
                   )}
                   <ul className="flex flex-col gap-0.5">

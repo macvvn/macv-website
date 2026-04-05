@@ -1,10 +1,10 @@
 import { notFound } from "next/navigation"
 import Link from "next/link"
+import Image from "next/image"
 import type { Metadata } from "next"
 import { products, getProductBySlug } from "@/lib/products"
 import type { Product } from "@/lib/products"
 import QuoteForm from "@/components/quote-form"
-import { Badge } from "@/components/ui/badge"
 import ProductGallery from "@/components/product-gallery"
 import { ProductSketch } from "@/components/product-sketch"
 import {
@@ -47,10 +47,37 @@ function RelatedCard({ product }: { product: Product }) {
       href={`/products/${product.category}/${product.slug}`}
       className="group flex flex-col border border-border bg-card hover:border-foreground/30 transition-colors duration-200"
     >
-      <div className="aspect-square bg-muted/30 border-b border-border p-5 flex items-center justify-center">
-        <div className="w-full h-full max-w-[100px] max-h-[100px] text-foreground/45 group-hover:text-foreground/65 transition-colors">
-          <ProductSketch subcategory={product.subcategory} slug={product.slug} />
-        </div>
+      <div className="relative aspect-square border-b border-border bg-background overflow-hidden">
+        {product.image ? (
+          <>
+            <Image
+              src={product.image}
+              alt={product.name}
+              width={400}
+              height={400}
+              className={`w-full h-full object-cover transition-opacity duration-500 ease-in-out ${
+                product.images && product.images.length > 1
+                  ? "opacity-100 group-hover:opacity-0"
+                  : ""
+              }`}
+            />
+            {product.images && product.images[1] && (
+              <Image
+                src={product.images[1]}
+                alt={`${product.name} alternate`}
+                width={400}
+                height={400}
+                className="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out"
+              />
+            )}
+          </>
+        ) : (
+          <div className="w-full h-full flex items-center justify-center p-5">
+            <div className="w-full h-full max-w-[100px] max-h-[100px] text-foreground/45 group-hover:text-foreground/65 transition-colors">
+              <ProductSketch subcategory={product.subcategory} slug={product.slug} />
+            </div>
+          </div>
+        )}
       </div>
       <div className="p-4 flex flex-col gap-1.5">
         <span className="text-xs uppercase tracking-wider text-muted-foreground font-sans">
@@ -124,7 +151,7 @@ export default async function ProductDetailPage({
       </div>
 
       {/* Main two-column layout */}
-      <div className="mx-auto max-w-7xl px-6 py-12 lg:px-8">
+      <div className="mx-auto max-w-7xl px-6 pt-20 pb-12 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-16">
 
           {/* Left column — Product Visual */}
@@ -164,7 +191,6 @@ export default async function ProductDetailPage({
               <span className="text-xs uppercase tracking-widest text-muted-foreground font-sans">
                 {product.subcategory}
               </span>
-              <div className="flex-1 h-px bg-border" />
             </div>
 
             {/* Product name */}
