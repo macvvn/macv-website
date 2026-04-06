@@ -399,8 +399,6 @@ export default async function ProductsPage({
             </h1>
             <p className="text-base text-foreground font-sans leading-relaxed max-w-2xl">
               Custom-manufactured soft goods and hard goods for brand merchandise programs.
-              Every product is available with bespoke branding, custom colourways, and full
-              sampling before production.
             </p>
           </div>
         </div>

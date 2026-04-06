@@ -10,9 +10,14 @@ import {
 export default function HomePage() {
   const softgoods = getProductsByCategory("softgoods")
   const hardgoods = getProductsByCategory("hardgoods")
+  const sublimation = products.find((p) => p.slug === "sublimation-products")
 
-  // 4 softgoods + 2 hardgoods for a balanced featured grid
-  const featured = [...softgoods.slice(0, 4), ...hardgoods.slice(0, 2)]
+  // 3 softgoods + sublimation + 2 hardgoods = 6 featured products
+  const featured = [
+    ...softgoods.filter((p) => p.slug !== "outerwear").slice(0, 3),
+    ...(sublimation ? [sublimation] : []),
+    ...hardgoods.slice(0, 2),
+  ]
 
   const tickerText =
     "SOFTGOODS · HARDGOODS · CUSTOM BRANDING · US & EU MARKETS · LOW MOQ · 30-45 DAY LEAD TIME · "

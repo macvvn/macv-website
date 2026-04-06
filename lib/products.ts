@@ -52,7 +52,7 @@ export const products: Product[] = [
     subcategory: "Apparel",
     slug: "hoodie",
     image: "/macv-hoodie.png",
-    images: ["/macv-hoodie.png", "/hoodie-merchandise.png"],
+    images: ["/macv-hoodie.png", "/hoodie-merchandise.png", "/hoodie-sketch.png"],
     description:
       "Premium fleece-back hoodies built for high-impact brand visibility through oversized graphics or tonal embroidery placements. Double-needle stitching throughout ensures durability across repeated wash cycles.",
     minOrderQty: 50,
@@ -228,8 +228,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Bag",
     slug: "cooler-bag",
-    image: "/can-cooler.png",
-    images: ["/can-cooler.png", "/cooler-bag.jpg"],
+    image: "/Cooler_bag-removebg-preview.png",
+    images: ["/Cooler_bag-removebg-preview.png"],
     description:
       "Insulated cooler bags with food-grade PEVA lining and leak-proof sealed zippers, perfect for food & beverage brand activations and summer promotional campaigns. External branding panels accommodate large-format screen print or heat-transfer artwork.",
     minOrderQty: 100,
@@ -473,8 +473,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Woven Patch",
     slug: "woven-patch",
-    image: "/woven-patch.jpg",
-    images: ["/woven-patch.jpg", "/woven-patch-macv.jpg"],
+    image: "/Woven_patch-removebg-preview.png",
+    images: ["/Woven_patch-removebg-preview.png"],
     description:
       "High-definition woven patches produced on shuttle looms, replicating fine-line brand artwork with exceptional colour fidelity and tactile texture. Merrow border, laser-cut, and iron-on backing options available for apparel and accessories application.",
     minOrderQty: 200,
@@ -505,8 +505,8 @@ export const products: Product[] = [
     category: "softgoods",
     subcategory: "Pet Product",
     slug: "dog-walking-street-bag",
-    image: "/dog-walking-street-bag.webp",
-    images: ["/dog-walking-street-bag.webp", "/dog-walking-street-bag-merchandise.jpg"],
+    image: "/Dog_Street_s_Bag-removebg-preview.png",
+    images: ["/Dog_Street_s_Bag-removebg-preview.png"],
     description:
       "Functional multi-pocket dog walking bags with integrated waste bag dispenser, treat pouches, and cross-body carry options for pet lifestyle brand programs. Screen print or embroidery branding on outer panel with durable, easy-clean fabric construction.",
     minOrderQty: 100,
@@ -528,6 +528,29 @@ export const products: Product[] = [
     leadTime: "30-45 days",
     materials: ["Cotton Muslin", "Bamboo Cotton", "Organic Cotton"],
     tags: ["pet", "bandana", "dog", "gifting", "lifestyle"],
+  },
+
+  // ─── SOFTGOODS › SUBLIMATION ──────────────────────────────────────────────
+  {
+    id: "sg-sub-001",
+    name: "Sublimation Products",
+    category: "softgoods",
+    subcategory: "Sublimation",
+    slug: "sublimation-products",
+    image: "/Sublimation Reversible T-shirt.png",
+    images: [
+      "/Sublimation Reversible T-shirt.png",
+      "/Sublimation Polo.png",
+      "/Sublimation T-shirt.jpg",
+      "/Sublimation Singlet.png",
+      "/Sublimation Cape-flag.png",
+    ],
+    description:
+      "Full-colour all-over sublimation printing on a wide range of garments and accessories including t-shirts, polos, singlets, reversible tees, and cape flags. Sublimation delivers vibrant, dye-infused colour with no hand feel — ideal for sports, events, and lifestyle brand programs requiring photographic or gradient artwork.",
+    minOrderQty: 50,
+    leadTime: "30-45 days",
+    materials: ["100% Polyester", "Polyester Blend", "Performance Fabric"],
+    tags: ["sublimation", "all-over-print", "sports", "apparel", "event"],
   },
 
   // ─── HARDGOODS › WOODEN DÉCOR ────────────────────────────────────────────
