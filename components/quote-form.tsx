@@ -210,14 +210,58 @@ export default function QuoteForm({ productName }: QuoteFormProps) {
           <Label htmlFor="productOfInterest" className="text-sm font-medium">
             Product of Interest
           </Label>
-          <Input
-            id="productOfInterest"
-            name="productOfInterest"
-            placeholder="e.g. Organic Cotton Tote Bags"
+          <Select
             value={formData.productOfInterest}
-            onChange={handleChange}
-            className="rounded-none"
-          />
+            onValueChange={(value) => setFormData((prev) => ({ ...prev, productOfInterest: value }))}
+          >
+            <SelectTrigger id="productOfInterest" className="w-full rounded-none">
+              <SelectValue placeholder="Select a product" />
+            </SelectTrigger>
+            <SelectContent>
+              <SelectItem value="T-Shirt">T-Shirt</SelectItem>
+              <SelectItem value="Polo">Polo</SelectItem>
+              <SelectItem value="Hoodie">Hoodie</SelectItem>
+              <SelectItem value="Outerwear">Outerwear</SelectItem>
+              <SelectItem value="Dressing Gown">Dressing Gown</SelectItem>
+              <SelectItem value="Knitting Sweater">Knitting Sweater</SelectItem>
+              <SelectItem value="School Backpack">School Backpack</SelectItem>
+              <SelectItem value="Member Backpack">Member Backpack</SelectItem>
+              <SelectItem value="Foldable Backpack">Foldable Backpack</SelectItem>
+              <SelectItem value="Tote Bag">Tote Bag</SelectItem>
+              <SelectItem value="Sports Bag">Sports Bag</SelectItem>
+              <SelectItem value="Toiletry Bag">Toiletry Bag</SelectItem>
+              <SelectItem value="Cross Body Bag">Cross Body Bag</SelectItem>
+              <SelectItem value="Shoulder Bag">Shoulder Bag</SelectItem>
+              <SelectItem value="Cooler Bag">Cooler Bag</SelectItem>
+              <SelectItem value="Wine Bag">Wine Bag</SelectItem>
+              <SelectItem value="Cap">Cap</SelectItem>
+              <SelectItem value="Bucket Hat">Bucket Hat</SelectItem>
+              <SelectItem value="Beanie with Pompom">Beanie with Pompom</SelectItem>
+              <SelectItem value="Skull Beanie">Skull Beanie</SelectItem>
+              <SelectItem value="Winter Scarf">Winter Scarf</SelectItem>
+              <SelectItem value="Summer Scarf">Summer Scarf</SelectItem>
+              <SelectItem value="Sports Towel">Sports Towel</SelectItem>
+              <SelectItem value="Cotton Towel">Cotton Towel</SelectItem>
+              <SelectItem value="Rain Coat">Rain Coat</SelectItem>
+              <SelectItem value="Umbrella">Umbrella</SelectItem>
+              <SelectItem value="Plush Toy">Plush Toy</SelectItem>
+              <SelectItem value="Pillow Case">Pillow Case</SelectItem>
+              <SelectItem value="Socks">Socks</SelectItem>
+              <SelectItem value="Woven Patch">Woven Patch</SelectItem>
+              <SelectItem value="Embroidery Patch">Embroidery Patch</SelectItem>
+              <SelectItem value="Dog Walking Street Bag">Dog Walking Street Bag</SelectItem>
+              <SelectItem value="Pet Bandana">Pet Bandana</SelectItem>
+              <SelectItem value="Sublimation Products">Sublimation Products</SelectItem>
+              <SelectItem value="Basic Wooden Décor Product">Basic Wooden Décor Product</SelectItem>
+              <SelectItem value="Bamboo Wooden Product">Bamboo Wooden Product</SelectItem>
+              <SelectItem value="Packaging">Packaging</SelectItem>
+              <SelectItem value="Hangtag">Hangtag</SelectItem>
+              <SelectItem value="Price Tag">Price Tag</SelectItem>
+              <SelectItem value="Flyer">Flyer</SelectItem>
+              <SelectItem value="Pen">Pen</SelectItem>
+              <SelectItem value="Others">Others</SelectItem>
+            </SelectContent>
+          </Select>
         </div>
         <div className="flex flex-col gap-1.5">
           <Label htmlFor="quantityRequired" className="text-sm font-medium">
@@ -227,7 +271,7 @@ export default function QuoteForm({ productName }: QuoteFormProps) {
             id="quantityRequired"
             name="quantityRequired"
             type="number"
-            min={50}
+            min={1}
             placeholder="500"
             value={formData.quantityRequired}
             onChange={handleChange}
