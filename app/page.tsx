@@ -1,11 +1,24 @@
 import Link from "next/link"
 import Image from "next/image"
+import type { Metadata } from "next"
 import { Button } from "@/components/ui/button"
 import { ProductSketch } from "@/components/product-sketch"
 import {
   products,
   getProductsByCategory,
 } from "@/lib/products"
+
+export const metadata: Metadata = {
+  title: "MACV | Custom Merchandise OEM & ODM",
+  description: "MACV produces custom soft goods and hard goods for brands across the US & EU. Low MOQ, 30–45 day lead time, full sampling before production.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "MACV | Custom Merchandise OEM & ODM",
+    description: "MACV produces custom soft goods and hard goods for brands across the US & EU. Low MOQ, 30–45 day lead time, full sampling before production.",
+    url: "/",
+    type: "website",
+  },
+}
 
 export default function HomePage() {
   const softgoods = getProductsByCategory("softgoods")

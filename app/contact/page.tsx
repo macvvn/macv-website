@@ -3,8 +3,14 @@ import QuoteForm from "@/components/quote-form"
 
 export const metadata: Metadata = {
   title: "Contact MACV | Request a Quote",
-  description:
-    "Get in touch with MACV for custom merchandise quotes, product enquiries, and partnership opportunities across US and EU markets.",
+  description: "Get in touch with MACV for custom merchandise quotes, product enquiries, and partnership opportunities across US and EU markets.",
+  alternates: { canonical: "/contact" },
+  openGraph: {
+    title: "Contact MACV | Request a Quote",
+    description: "Get in touch with MACV for custom merchandise quotes, product enquiries, and partnership opportunities across US and EU markets.",
+    url: "/contact",
+    type: "website",
+  },
 }
 
 export default function ContactPage() {

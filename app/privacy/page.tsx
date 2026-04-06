@@ -3,7 +3,14 @@ import Link from "next/link"
 
 export const metadata: Metadata = {
   title: "Privacy Policy | MACV",
-  description: "How MACV collects, uses, and protects your personal information.",
+  description: "Read MACV's privacy policy to understand how we collect, use, and protect your personal data in compliance with GDPR and applicable US regulations.",
+  alternates: { canonical: "/privacy" },
+  openGraph: {
+    title: "Privacy Policy | MACV",
+    description: "Read MACV's privacy policy to understand how we collect, use, and protect your personal data in compliance with GDPR and applicable US regulations.",
+    url: "/privacy",
+    type: "website",
+  },
 }
 
 export default function PrivacyPage() {

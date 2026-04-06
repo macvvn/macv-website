@@ -4,8 +4,14 @@ import Image from "next/image"
 
 export const metadata: Metadata = {
   title: "News & Updates | MACV",
-  description:
-    "Industry insights, product launches, and company news from MACV — your merchandise partner across US & EU markets.",
+  description: "Industry insights, product launches, and company news from MACV — your merchandise partner across US & EU markets.",
+  alternates: { canonical: "/news" },
+  openGraph: {
+    title: "News & Updates | MACV",
+    description: "Industry insights, product launches, and company news from MACV — your merchandise partner across US & EU markets.",
+    url: "/news",
+    type: "website",
+  },
 }
 
 const articles = [

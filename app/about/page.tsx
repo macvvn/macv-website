@@ -3,8 +3,14 @@ import Image from "next/image"
 
 export const metadata: Metadata = {
   title: "About MACV | OEM & ODM Trading Specialist",
-  description:
-    "MACV specializes in OEM & ODM trading of soft goods, paper-based packaging, and hard goods. Small-batch production, agile supply chain, serving US & EU markets.",
+  description: "MACV specializes in OEM & ODM trading of soft goods, paper-based packaging, and hard goods. Small-batch production, agile supply chain, serving US & EU markets.",
+  alternates: { canonical: "/about" },
+  openGraph: {
+    title: "About MACV | OEM & ODM Trading Specialist",
+    description: "MACV specializes in OEM & ODM trading of soft goods, paper-based packaging, and hard goods. Small-batch production, agile supply chain, serving US & EU markets.",
+    url: "/about",
+    type: "website",
+  },
 }
 
 export default function AboutPage() {

@@ -29,12 +29,21 @@ export async function generateMetadata({
 }: {
   params: Promise<{ category: string; slug: string }>
 }): Promise<Metadata> {
-  const { slug } = await params
+  const { category, slug } = await params
   const product = getProductBySlug(slug)
   if (!product) return { title: "Product Not Found" }
+  const description = product.description.slice(0, 160)
   return {
-    title: `${product.name} — MACV`,
-    description: product.description.slice(0, 160),
+    title: `${product.name} | MACV Custom Merchandise`,
+    description,
+    alternates: { canonical: `/products/${category}/${slug}` },
+    openGraph: {
+      title: `${product.name} | MACV Custom Merchandise`,
+      description,
+      url: `/products/${category}/${slug}`,
+      type: "website",
+      ...(product.image ? { images: [{ url: product.image, width: 800, height: 800, alt: product.name }] } : {}),
+    },
   }
 }
 
@@ -120,6 +129,31 @@ export default async function ProductDetailPage({
 
   return (
     <div className="min-h-screen bg-background">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": product.name,
+            "description": product.description,
+            "category": product.subcategory,
+            "brand": {
+              "@type": "Brand",
+              "name": "MACV"
+            },
+            ...(product.image ? { "image": `https://macv-website.vercel.app${product.image}` } : {}),
+            "offers": {
+              "@type": "Offer",
+              "availability": "https://schema.org/InStock",
+              "seller": {
+                "@type": "Organization",
+                "name": "MACV Trading Service Import Export Company Limited"
+              }
+            }
+          })
+        }}
+      />
       {/* Breadcrumb bar */}
       <div className="border-b border-border bg-muted/20">
         <div className="mx-auto max-w-7xl px-6 py-4 lg:px-8">

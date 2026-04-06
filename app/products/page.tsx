@@ -1,11 +1,24 @@
 import Link from "next/link"
 import Image from "next/image"
+import type { Metadata } from "next"
 import {
   products,
   softgoodsSubcategories,
   hardgoodsSubcategories,
 } from "@/lib/products"
 import type { Product } from "@/lib/products"
+
+export const metadata: Metadata = {
+  title: "Products | MACV Custom Merchandise",
+  description: "Browse our full catalog of custom soft goods and hard goods — apparel, bags, headwear, wooden décor, packaging, and more. Low MOQ for US & EU brands.",
+  alternates: { canonical: "/products" },
+  openGraph: {
+    title: "Products | MACV Custom Merchandise",
+    description: "Browse our full catalog of custom soft goods and hard goods — apparel, bags, headwear, wooden décor, packaging, and more. Low MOQ for US & EU brands.",
+    url: "/products",
+    type: "website",
+  },
+}
 
 // ─── Sketch SVG helpers ────────────────────────────────────────────────────────
 
