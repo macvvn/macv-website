@@ -37,18 +37,6 @@ export default function HomePage() {
 
   return (
     <>
-      <style>{`
-        @keyframes marquee {
-          from { transform: translateX(0); }
-          to   { transform: translateX(-50%); }
-        }
-        .marquee-track {
-          display: flex;
-          width: max-content;
-          animation: marquee 20s linear infinite;
-        }
-      `}</style>
-
       {/* ═══════════════════════════════════════════════════════════════════
           SECTION 1 — HERO
       ═══════════════════════════════════════════════════════════════════ */}
@@ -83,21 +71,13 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Right — Hero Image (mobile: below text, desktop: right column) */}
-          <div className="w-full aspect-[4/3] relative lg:hidden">
+          {/* Right — Hero Image (single image, responsive via CSS) */}
+          <div className="w-full aspect-[4/3] relative lg:aspect-auto lg:pt-28">
             <Image
               src="/macvvietnam-merchandising.png"
               alt="MACV custom merchandise — t-shirt, tote bag, cap, and hoodie"
               fill
-              className="object-contain object-center"
-              priority
-            />
-          </div>
-          <div className="relative hidden lg:block pt-28">
-            <Image
-              src="/macvvietnam-merchandising.png"
-              alt="MACV custom merchandise — t-shirt, tote bag, cap, and hoodie"
-              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-contain object-center"
               priority
             />
@@ -139,6 +119,7 @@ export default function HomePage() {
                 src="/softgoods-merchandise.png"
                 alt=""
                 fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover object-center opacity-20"
                 aria-hidden="true"
               />
@@ -171,6 +152,7 @@ export default function HomePage() {
                 src="/hardgoods-merchandise.png"
                 alt=""
                 fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover object-center opacity-20"
                 aria-hidden="true"
               />

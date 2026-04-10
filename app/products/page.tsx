@@ -400,6 +400,7 @@ export default async function ProductsPage({
               src="/macvvietnam-our-products.png"
               alt=""
               fill
+              sizes="100vw"
               className="object-cover object-center"
               priority
               aria-hidden="true"

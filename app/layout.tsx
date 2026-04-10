@@ -53,19 +53,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-N9DB9JZT');`}
         </Script>
-        {/* Google Analytics 4 */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-PYV24P48DE"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-PYV24P48DE');
-          `}
-        </Script>
+        {/* GA4 is loaded via GTM above — no separate script needed */}
       </head>
       <body className="font-sans antialiased bg-background text-foreground">
         {/* Google Tag Manager (noscript) */}

@@ -24,6 +24,7 @@ export default function AboutPage() {
             src="/macv-vietnam-about-us.png"
             alt=""
             fill
+            sizes="100vw"
             className="object-cover object-center"
             priority
             aria-hidden="true"
@@ -57,6 +58,7 @@ export default function AboutPage() {
                 src="/macv-warehouse.jpg"
                 alt="MACV warehouse"
                 fill
+                sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover object-center"
               />
             </div>

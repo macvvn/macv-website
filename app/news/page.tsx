@@ -58,6 +58,7 @@ export default function NewsPage() {
             src="/macv-news.png"
             alt=""
             fill
+            sizes="100vw"
             className="object-cover object-center"
             priority
             aria-hidden="true"
@@ -90,6 +91,7 @@ export default function NewsPage() {
                   src="/eco-serve.jpg"
                   alt="5 Trending Merchandise Items for 2026"
                   fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover object-center"
                 />
               </div>
@@ -141,6 +143,7 @@ export default function NewsPage() {
                       src={article.image}
                       alt={article.title}
                       fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover object-center"
                     />
                   )}
