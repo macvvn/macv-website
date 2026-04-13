@@ -19,7 +19,7 @@ const dmSans = DM_Sans({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://macv-website.vercel.app"),
+  metadataBase: new URL("https://www.macv.com.vn"),
   title: "MACV | Custom Merchandise OEM & ODM",
   description: "MACV specializes in OEM & ODM trading of soft goods, paper-based packaging, and hard goods. Serving US & EU markets.",
   icons: {
@@ -72,8 +72,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               "@context": "https://schema.org",
               "@type": "Organization",
               "name": "MACV Trading Service Import Export Company Limited",
-              "url": "https://macv-website.vercel.app",
-              "logo": "https://macv-website.vercel.app/macv-logo-removebg.png",
+              "url": "https://www.macv.com.vn",
+              "logo": "https://www.macv.com.vn/macv-logo-removebg.png",
               "contactPoint": {
                 "@type": "ContactPoint",
                 "telephone": "+84857020202",

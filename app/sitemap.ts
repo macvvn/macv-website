@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next"
 import { products } from "@/lib/products"
 
-const BASE_URL = "https://macv-website.vercel.app"
+const BASE_URL = "https://www.macv.com.vn"
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
