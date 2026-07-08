@@ -112,7 +112,15 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="mt-16 pt-8 border-t border-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <p className="text-xs text-muted-foreground">
-            &copy; {new Date().getFullYear()} MACV Trading Service Import Export Company Limited. All rights reserved.
+            &copy; {new Date().getFullYear()} MACV Trading Service Import Export Company Limited. Designed &amp; Built by{" "}
+            <a
+              href="https://www.growthtrait.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-primary transition-colors underline underline-offset-2"
+            >
+              Growthtrait
+            </a>
           </p>
           <div className="flex items-center gap-6">
             <Link
