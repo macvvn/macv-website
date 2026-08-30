@@ -55,8 +55,8 @@ export default function AboutPage() {
             </blockquote>
             <div className="relative w-full aspect-[4/3] overflow-hidden mt-6">
               <Image
-                src="/macv-warehouse.jpg"
-                alt="MACV warehouse"
+                src="/mac-xuong.JPG"
+                alt="MACV production workshop"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover object-center"
