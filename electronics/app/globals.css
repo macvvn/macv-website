@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+
+  /* MACV brand — shared with www.macv.com.vn */
+  --color-paper: oklch(0.975 0.006 80);
+  --color-sand: oklch(0.93 0.008 80);
+  --color-line: oklch(0.87 0.008 80);
+  --color-ink: oklch(0.17 0.008 60);
+  --color-ink-soft: oklch(0.42 0.006 60);
+  --color-copper: oklch(0.55 0.13 40);
+  --color-copper-bright: oklch(0.68 0.13 45);
+
+  /* Electronics division: dark "board" surface */
+  --color-board: oklch(0.2 0.012 170);
+  --color-board-line: oklch(0.32 0.014 170);
+  --color-board-text: oklch(0.86 0.01 170);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+/* Section label: "01 / SERVICES" */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-copper);
+}
+
+/* Unconfirmed content, visible only in draft mode */
+.to-confirm {
+  background: oklch(0.93 0.14 100 / 0.55);
+  box-shadow: inset 0 -2px 0 oklch(0.72 0.16 85);
+  color: inherit;
+  padding: 0 0.15em;
+  cursor: help;
+}
+
+.bg-board .to-confirm {
+  background: oklch(0.6 0.12 95 / 0.45);
+}
+
+@keyframes trace {
+  from { stroke-dashoffset: var(--len); }
+  to { stroke-dashoffset: 0; }
+}
+
+.trace {
+  stroke-dasharray: var(--len);
+  animation: trace 2.4s cubic-bezier(0.6, 0, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trace { animation: none; }
+  html { scroll-behavior: auto; }
+}

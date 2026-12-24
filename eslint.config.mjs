@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Separate Next.js app (electronics.macv.com.vn), linted on its own.
+    "electronics/**",
   ]),
 ]);
 

@@ -36,6 +36,14 @@ export default function Footer() {
             <p className="text-xs text-muted-foreground tracking-wider uppercase mt-2">
               Serving US &amp; EU Markets
             </p>
+            <a
+              href="https://electronics.macv.com.vn"
+              className="mt-2 inline-flex items-center gap-2 self-start border border-foreground px-4 py-2.5 text-xs font-medium tracking-widest uppercase text-foreground hover:bg-foreground hover:text-background transition-colors"
+            >
+              MACV Electronics
+              <span aria-hidden="true">→</span>
+            </a>
+            <p className="-mt-2 text-xs text-muted-foreground">SMT – PCBA &amp; box build manufacturing</p>
           </div>
 
           {/* Company column */}
