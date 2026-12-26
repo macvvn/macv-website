@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { pageMeta } from "@/lib/seo"
 import { T } from "@/components/confirm"
 import { Container, CtaBand } from "@/components/ui"
 import { boardGrid as grid, ChipIcon, TraceFlow } from "@/components/board"
@@ -11,11 +12,7 @@ import { photos } from "@/lib/photos"
 // "Gần 30 năm" comes from the factory profile. Never name the factory, its founding
 // year or its location here.
 
-export const metadata: Metadata = {
-  title: "Giới thiệu",
-  description:
-    "Gần 30 năm kinh nghiệm sản xuất. Nhà xưởng 12.600 m²: SMT có SPI và AOI, 2 line hàn sóng, ép nhựa 250 tấn, 12 line lắp ráp, bốn chốt kiểm tra chất lượng. Lĩnh vực: gia dụng, IoT, chiếu sáng, công suất, công tơ điện.",
-}
+export const metadata: Metadata = pageMeta("/gioi-thieu")
 
 // The factory profile shows meter boards in volume production today.
 const inProduction = "Thiết bị đo & công tơ điện"

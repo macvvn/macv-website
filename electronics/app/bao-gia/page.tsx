@@ -1,13 +1,11 @@
 import type { Metadata } from "next"
+import { pageMeta } from "@/lib/seo"
 import RfqForm from "@/components/rfq-form"
 import RfqPanel from "@/components/rfq-panel"
 import { Container } from "@/components/ui"
 import { services } from "@/lib/content"
 
-export const metadata: Metadata = {
-  title: "Yêu cầu báo giá",
-  description: "Gửi file Gerber, BOM và số lượng để MACV Electronics báo giá gia công SMT – PCBA, stencil, thiết kế mạch hoặc box build.",
-}
+export const metadata: Metadata = pageMeta("/bao-gia")
 
 type Props = { searchParams: Promise<{ "dich-vu"?: string }> }
 

@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation"
 import type { Metadata } from "next"
 import ServiceView from "@/components/service-view"
-import { services } from "@/lib/content"
+import { pageMeta } from "@/lib/seo"
+import { services, serviceHref } from "@/lib/content"
 
 type Props = { params: Promise<{ service: string; sub: string }> }
 
@@ -16,7 +17,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { service, sub } = await params
   const s = find(service, sub)
-  return s ? { title: s.name, description: s.short } : {}
+  return s ? pageMeta(serviceHref(s)) : {}
 }
 
 export default async function Page({ params }: Props) {

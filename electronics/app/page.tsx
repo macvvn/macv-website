@@ -1,4 +1,6 @@
+import type { Metadata } from "next"
 import Link from "next/link"
+import { pageMeta } from "@/lib/seo"
 import PhotoFrame from "@/components/photo"
 import RfqForm from "@/components/rfq-form"
 import RfqPanel from "@/components/rfq-panel"
@@ -7,6 +9,8 @@ import { Container, Readouts } from "@/components/ui"
 import { boardGrid, ChipIcon, TraceFlow } from "@/components/board"
 import { childServices, industries, pages, process, serviceHref, stats, topServices, whyMacv } from "@/lib/content"
 import { photos } from "@/lib/photos"
+
+export const metadata: Metadata = pageMeta("/")
 
 export default function Home() {
   return (

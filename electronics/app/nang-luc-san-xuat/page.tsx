@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { pageMeta } from "@/lib/seo"
 import { T } from "@/components/confirm"
 import { TraceFlow } from "@/components/board"
 import { Container, CtaBand, PageHero, Readouts } from "@/components/ui"
@@ -6,10 +7,7 @@ import { capabilityGroups } from "@/lib/content"
 import PhotoFrame from "@/components/photo"
 import { photos } from "@/lib/photos"
 
-export const metadata: Metadata = {
-  title: "Năng lực sản xuất",
-  description: "Thiết bị và giới hạn kỹ thuật: line SMT, DIP, lắp ráp, ép nhựa và kiểm tra tại MACV Electronics.",
-}
+export const metadata: Metadata = pageMeta("/nang-luc-san-xuat")
 
 // SMT line, in machine order, from the factory profile.
 const smtLine = [
