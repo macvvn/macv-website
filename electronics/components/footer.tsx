@@ -3,7 +3,7 @@ import Image from "next/image"
 import { pages, serviceHref, services } from "@/lib/content"
 import { site } from "@/lib/site"
 
-const companyLinks = [pages.about, pages.capabilities, pages.rfq]
+const companyLinks = [pages.about, pages.capabilities, pages.rfq, pages.blog]
 
 // The logo file has a gold mark and dark-grey "macv" letters. On the dark
 // footer, keep the mark as is and redraw the letters in light paper colour

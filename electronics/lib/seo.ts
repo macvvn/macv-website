@@ -46,6 +46,10 @@ export const seo: Record<string, { title: string; description: string }> = {
     title: "Về MACV Electronics: gần 30 năm kinh nghiệm sản xuất",
     description: "Gần 30 năm kinh nghiệm sản xuất điện tử, nhà xưởng 12.600 m²: line SMT có SPI và AOI, 2 line hàn sóng, ép nhựa 250 tấn, 12 line lắp ráp, bốn chốt kiểm tra.",
   },
+  "/blog": {
+    title: "Blog kỹ thuật SMT, PCBA và sản xuất điện tử | MACV",
+    description: "Kiến thức kỹ thuật cho kỹ sư và người mua hàng: PCB, SMT, dây chuyền SMT, BOM, chống tĩnh điện ESD và kinh nghiệm chuẩn bị file để gia công PCBA nhanh.",
+  },
   "/bao-gia": {
     title: "Yêu cầu báo giá gia công SMT – PCBA, box build | MACV",
     description: "Gửi Gerber, BOM, file pick-and-place và số lượng để nhận báo giá gia công SMT – PCBA, stencil, thiết kế mạch, mua linh kiện BOM hoặc box build từ MACV.",
@@ -58,12 +62,22 @@ export const ogImage = { url: "/og.jpg", width: 1200, height: 630, alt: "MACV El
 export function pageMeta(path: string): Metadata {
   const m = seo[path]
   if (!m) return {}
+  return metaFor(path, m.title, m.description)
+}
+
+export function metaFor(
+  path: string,
+  title: string,
+  description: string,
+  type: "website" | "article" = "website",
+  image: { url: string; alt: string; width?: number; height?: number } = ogImage
+): Metadata {
   return {
-    title: { absolute: m.title },
-    description: m.description,
+    title: { absolute: title },
+    description,
     alternates: { canonical: path },
     // Page-level openGraph replaces the layout one, so repeat the shared fields.
-    openGraph: { title: m.title, description: m.description, url: path, type: "website", siteName: "MACV Electronics", locale: "vi_VN", images: [ogImage] },
-    twitter: { card: "summary_large_image", title: m.title, description: m.description, images: [ogImage.url] },
+    openGraph: { title, description, url: path, type, siteName: "MACV Electronics", locale: "vi_VN", images: [image] },
+    twitter: { card: "summary_large_image", title, description, images: [image.url] },
   }
 }

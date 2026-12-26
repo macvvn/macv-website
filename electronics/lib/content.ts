@@ -197,6 +197,7 @@ export const pages = {
   capabilities: { href: "/nang-luc-san-xuat", label: "Năng lực sản xuất" },
   about: { href: "/gioi-thieu", label: "Giới thiệu" },
   rfq: { href: "/bao-gia", label: "Yêu cầu báo giá" },
+  blog: { href: "/blog", label: "Blogs" },
 }
 
 export const stats: { value: string; unit?: string; label: string }[] = [
