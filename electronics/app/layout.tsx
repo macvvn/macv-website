@@ -6,7 +6,7 @@ import Header from "@/components/header"
 import Footer from "@/components/footer"
 import DraftBanner from "@/components/draft-banner"
 import { isDraft, site, siteUrl } from "@/lib/site"
-import { seo } from "@/lib/seo"
+import { ogImage, seo } from "@/lib/seo"
 
 const sans = Be_Vietnam_Pro({ subsets: ["latin", "vietnamese"], weight: ["400", "500", "600", "700"], variable: "--font-sans" })
 const mono = JetBrains_Mono({ subsets: ["latin", "vietnamese"], variable: "--font-mono", weight: ["400", "500"] })
@@ -18,7 +18,8 @@ export const metadata: Metadata = {
   title: { default: title, template: "%s | MACV Electronics" },
   description,
   icons: { icon: "/macv-logo-removebg-preview.png", apple: "/macv-logo-removebg-preview.png" },
-  openGraph: { title, description, url: "/", type: "website", siteName: site.name, locale: "vi_VN" },
+  openGraph: { title, description, url: "/", type: "website", siteName: site.name, locale: "vi_VN", images: [ogImage] },
+  twitter: { card: "summary_large_image", title, description, images: [ogImage.url] },
   // While in draft, keep every page out of search engines.
   robots: isDraft ? { index: false, follow: false } : { index: true, follow: true },
 }

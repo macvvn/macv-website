@@ -52,6 +52,9 @@ export const seo: Record<string, { title: string; description: string }> = {
   },
 }
 
+// Share image for every page: 1200×630, rendered from the site's own look.
+export const ogImage = { url: "/og.jpg", width: 1200, height: 630, alt: "MACV Electronics: gia công SMT – PCBA và box build" }
+
 export function pageMeta(path: string): Metadata {
   const m = seo[path]
   if (!m) return {}
@@ -60,6 +63,7 @@ export function pageMeta(path: string): Metadata {
     description: m.description,
     alternates: { canonical: path },
     // Page-level openGraph replaces the layout one, so repeat the shared fields.
-    openGraph: { title: m.title, description: m.description, url: path, type: "website", siteName: "MACV Electronics", locale: "vi_VN" },
+    openGraph: { title: m.title, description: m.description, url: path, type: "website", siteName: "MACV Electronics", locale: "vi_VN", images: [ogImage] },
+    twitter: { card: "summary_large_image", title: m.title, description: m.description, images: [ogImage.url] },
   }
 }
