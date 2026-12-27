@@ -72,6 +72,10 @@ Vercel: a **second project** on the same repo (not the `macv-website` project).
 3. Environment variables: `GMAIL_USER`, `GMAIL_APP_PASSWORD` (same as macv-website),
    `RFQ_TO_EMAIL`, `NEXT_PUBLIC_SITE_URL=https://electronics.macv.com.vn`, optionally
    `NEXT_PUBLIC_GA_ID`. Do not set `NEXT_PUBLIC_DRAFT_MODE`.
+   `NEXT_PUBLIC_GA_ID` uses the same GA4 property as macv.com.vn (`G-PYV24P48DE`); add it
+   as type **Config**, not Secret (public prefix). It is read at build time, so a new
+   deploy is needed after changing it. A push that changes nothing under `electronics/`
+   does not rebuild this project.
 4. Settings → Domains → add `electronics.macv.com.vn`.
 5. At the DNS provider for macv.com.vn, add a `CNAME` record `electronics` → the value Vercel shows.
 6. Optional: in this project's Settings → Git → Ignored Build Step, use
